@@ -1,0 +1,5047 @@
+{
+ "generatedAt": "2026-10-31T17:07:56.983Z",
+ "fetchedAt": "2026-10-31T18:45:44",
+ "freshness": {
+  "months": 36,
+  "since": "2023-10-31"
+ },
+ "categories": [
+  {
+   "id": "planning",
+   "title": "תכנון"
+  },
+  {
+   "id": "renewal",
+   "title": "התחדשות עירונית"
+  },
+  {
+   "id": "infra",
+   "title": "תשתיות"
+  },
+  {
+   "id": "community",
+   "title": "מינהלים קהילתיים"
+  },
+  {
+   "id": "public_now",
+   "title": "מבני ציבור — קיים"
+  },
+  {
+   "id": "public_future",
+   "title": "מבני ציבור — עתידי"
+  },
+  {
+   "id": "masterplans",
+   "title": "תכניות אב"
+  },
+  {
+   "id": "open",
+   "title": "שטחים פתוחים"
+  },
+  {
+   "id": "heritage",
+   "title": "שימור"
+  },
+  {
+   "id": "works",
+   "title": "עבודות"
+  },
+  {
+   "id": "stats",
+   "title": "מבנים ונתונים סטטיסטיים"
+  },
+  {
+   "id": "hidden",
+   "title": "תכניות מוסתרות",
+   "collapsed": true
+  }
+ ],
+ "neighborhoods": [
+  {
+   "id": "armon",
+   "name": "ארמון הנציב",
+   "officialName": "תלפיות מזרח",
+   "code": 360,
+   "color": "#e94560"
+  },
+  {
+   "id": "harhoma",
+   "name": "הר חומה",
+   "officialName": "חומת שמואל - הר חומה",
+   "code": 242,
+   "color": "#f39c12"
+  },
+  {
+   "id": "gilo",
+   "name": "גילה",
+   "officialName": "גילה",
+   "code": 188,
+   "color": "#27ae60"
+  },
+  {
+   "id": "tzurbaher",
+   "name": "צור באהר",
+   "officialName": "צור באהר",
+   "code": 544,
+   "color": "#8e44ad"
+  },
+  {
+   "id": "mukaber",
+   "name": "ג'בל מוכבר",
+   "officialName": "ג'בל מוקאבר",
+   "code": 96,
+   "color": "#2980b9"
+  }
+ ],
+ "cbsFields": [
+  [
+   "pop_approx",
+   "אוכלוסייה (מעוגל)",
+   "num"
+  ],
+  [
+   "hh_total_approx",
+   "משקי בית (מעוגל)",
+   "num"
+  ],
+  [
+   "size_avg",
+   "גודל משק בית ממוצע"
+  ],
+  [
+   "pop_density",
+   "צפיפות (נפשות לקמ\"ר)",
+   "num"
+  ],
+  [
+   "ReligionHeb",
+   "דת עיקרית"
+  ],
+  [
+   "hh_MidatDatiyut",
+   "מידת דתיות עיקרית (משקי בית)"
+  ],
+  [
+   "age0_19_pcnt",
+   "גילאי 0–19 (%)"
+  ],
+  [
+   "age20_64_pcnt",
+   "גילאי 20–64 (%)"
+  ],
+  [
+   "age65_pcnt",
+   "גילאי 65+ (%)"
+  ],
+  [
+   "age_median",
+   "גיל חציוני"
+  ],
+  [
+   "ChldBorn_avg",
+   "ממוצע ילדים שנולדו לאישה"
+  ],
+  [
+   "AcadmCert_pcnt",
+   "בעלי תואר אקדמי (%)"
+  ],
+  [
+   "Empl_pcnt",
+   "שכירים מבין המועסקים (%)"
+  ],
+  [
+   "WrkY_pcnt",
+   "עבדו בשנה האחרונה (%)"
+  ],
+  [
+   "employeesAnnual_medWage",
+   "שכר שנתי חציוני לשכירים (₪)",
+   "num"
+  ],
+  [
+   "own_pcnt",
+   "דירות בבעלות (%)"
+  ],
+  [
+   "rent_pcnt",
+   "דירות בשכירות (%)"
+  ],
+  [
+   "Vehicle0_pcnt",
+   "משקי בית ללא רכב (%)"
+  ],
+  [
+   "Vehicle2up_pcnt",
+   "משקי בית עם 2+ רכבים (%)"
+  ],
+  [
+   "Parking_pcnt",
+   "עם חניה (%)"
+  ],
+  [
+   "change_pcnt",
+   "שינוי באוכלוסייה מאז 2008 (%)"
+  ]
+ ],
+ "basemaps": [
+  {
+   "id": "muni",
+   "title": "מפה עירונית (עיריית ירושלים)",
+   "attribution": "מפת רקע: עיריית ירושלים — GIS",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/Jrslm_Vector_Blds_ForCache/MapServer/tile/{z}/{y}/{x}",
+   "crs": "EPSG:2039",
+   "origin": [
+    195000,
+    653000
+   ],
+   "resolutions": [
+    135.46693760054188,
+    67.73346880027094,
+    33.86673440013547,
+    16.933367200067735,
+    8.466683600033868,
+    4.233341800016934,
+    2.116670900008467,
+    1.0583354500042335,
+    0.5291677250021167,
+    0.26458386250105836,
+    0.13229193125052918,
+    0.06614596562526459,
+    0.033072982812632296
+   ],
+   "tileSize": 512,
+   "extent": [
+    208117.1843,
+    624114.9286000002,
+    225311.06769999955,
+    643386.6578000002
+   ]
+  },
+  {
+   "id": "ortho",
+   "title": "תצ\"א עירונית (07/2026)",
+   "attribution": "תצלום אוויר 07/2026: עיריית ירושלים",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/Ortho072026/MapServer/tile/{z}/{y}/{x}",
+   "crs": "EPSG:2039",
+   "origin": [
+    205000,
+    645000
+   ],
+   "resolutions": [
+    67.73346880027094,
+    33.86673440013547,
+    16.933367200067735,
+    8.466683600033868,
+    4.233341800016934,
+    2.116670900008467,
+    1.0583354500042335,
+    0.5291677250021167,
+    0.26458386250105836,
+    0.13229193125052918,
+    0.06614596562526459,
+    0.033072982812632296
+   ],
+   "tileSize": 256,
+   "extent": [
+    202452.56881616352,
+    610610.2420015327,
+    251069.8535507327,
+    664386.9120548725
+   ]
+  },
+  {
+   "id": "osm",
+   "title": "OpenStreetMap",
+   "note": "רקע חזותי בלבד — אינו מקור מידע במערכת",
+   "crs": "EPSG:3857",
+   "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+   "attribution": "© OpenStreetMap contributors",
+   "maxZoom": 19
+  },
+  {
+   "id": "none",
+   "title": "ללא",
+   "crs": "EPSG:3857"
+  }
+ ],
+ "layers": [
+  {
+   "key": "plans",
+   "title": "תב\"ע",
+   "category": "planning",
+   "source": "iplan_xplan",
+   "layerId": 1,
+   "description": "קווים כחולים של תכניות מקוונות (Xplan) — כל התכניות שקו הכחול שלהן חותך את אחת מחמש השכונות.",
+   "geom": "polygon",
+   "defaultOn": true,
+   "dateField": "last_update_date",
+   "idField": "objectid",
+   "splitWide": {
+    "toLayer": "plans_wide",
+    "maxShareInside": 0.2,
+    "minAreaDunam": 2000
+   },
+   "style": {
+    "weight": 2,
+    "fillOpacity": 0.15,
+    "colorBy": {
+     "field": "internet_short_status",
+     "map": {
+      "פרסום אישור": "#1565c0",
+      "התכנית אושרה": "#1565c0",
+      "סיום טיפול": "#616161",
+      "פרסום הפקדה": "#ef6c00",
+      "בתהליך הפקדה": "#f9a825",
+      "בתהליך אישור": "#ad1457",
+      "קיום תנאי סף": "#eb0000",
+      "החלטה בדיון": "#d84315",
+      "פרסום הכנה": "#eb0000",
+      "פרסום הבקשה": "#eb0000",
+      "העברה להערות והשגות": "#c2185b",
+      "_": "#3949ab"
+     }
+    }
+   },
+   "filters": [
+    {
+     "field": "internet_short_status",
+     "label": "סטטוס"
+    },
+    {
+     "field": "entity_subtype_desc",
+     "label": "סוג תכנית"
+    }
+   ],
+   "popup": {
+    "kind": "plan"
+   },
+   "link": {
+    "field": "pl_url",
+    "label": "← מבא\"ת (מינהל התכנון)"
+   },
+   "available": true,
+   "count": 260,
+   "file": "layers/plans.geojson",
+   "sizeKB": 1129,
+   "sourceId": "iplan_xplan:1",
+   "url": "https://ags.iplan.gov.il/arcgisiplan/rest/services/PlanningPublic/Xplan/MapServer/1",
+   "arcgis": true,
+   "oidField": "objectid",
+   "officialLayerName": "קוים כחולים-תכניות מקוונות",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2018-12-04",
+    "2026-10-29"
+   ],
+   "statusCount": {
+    "verified": 111,
+    "official_unverified": 149
+   },
+   "nbCount": {
+    "armon": 40,
+    "harhoma": 23,
+    "gilo": 80,
+    "tzurbaher": 91,
+    "mukaber": 29
+   },
+   "filterValues": {
+    "internet_short_status": [
+     {
+      "value": "פרסום אישור",
+      "count": 101
+     },
+     {
+      "value": "התכנית אושרה",
+      "count": 61
+     },
+     {
+      "value": "סיום טיפול",
+      "count": 38
+     },
+     {
+      "value": "קיום תנאי סף",
+      "count": 21
+     },
+     {
+      "value": "החלטה בדיון",
+      "count": 14
+     },
+     {
+      "value": "פרסום הפקדה",
+      "count": 9
+     },
+     {
+      "value": "בתהליך הפקדה",
+      "count": 6
+     },
+     {
+      "value": "בתהליך אישור",
+      "count": 3
+     },
+     {
+      "value": "(ללא ערך)",
+      "count": 2
+     },
+     {
+      "value": "פרסום הכנה",
+      "count": 2
+     },
+     {
+      "value": "פרסום הבקשה",
+      "count": 2
+     },
+     {
+      "value": "העברה להערות והשגות",
+      "count": 1
+     }
+    ],
+    "entity_subtype_desc": [
+     {
+      "value": "תכנית מתאר מקומית",
+      "count": 243
+     },
+     {
+      "value": "תכנית מפורטת",
+      "count": 12
+     },
+     {
+      "value": "הודעה לפי סעיף 77 ו 78 לחוק התכנון והבניה",
+      "count": 5
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "date_saf",
+    "depositing_date",
+    "district_name",
+    "entity_subtype_desc",
+    "jurstiction_area_name",
+    "ja_concat",
+    "last_update_date",
+    "mp_id",
+    "objectid",
+    "on_hold_date",
+    "open_date",
+    "pa_concat",
+    "pl_area_dunam",
+    "pl_by_auth_of",
+    "pl_date_8",
+    "pl_date_advertise",
+    "pl_date7",
+    "pl_id",
+    "pl_landuse_string",
+    "pl_last_deposit_date",
+    "pl_name",
+    "pl_number",
+    "pl_order_print_version",
+    "pl_tasrit_prn_version",
+    "pl_url",
+    "plan_area_name",
+    "plan_charactor_name",
+    "plan_county_name",
+    "pq_authorised_quantity_105",
+    "pq_authorised_quantity_110",
+    "pq_authorised_quantity_120",
+    "pq_detailed_plan_105",
+    "pq_detailed_plan_110",
+    "pq_detailed_plan_80",
+    "pq_implementation_105",
+    "quantity_delta_105",
+    "quantity_delta_110",
+    "quantity_delta_120",
+    "quantity_delta_125",
+    "quantity_delta_60",
+    "quantity_delta_75",
+    "quantity_delta_80",
+    "receiving_date",
+    "station_desc",
+    "internet_short_status",
+    "pl_objectives",
+    "pl_rejection_date"
+   ],
+   "fieldAliases": {
+    "date_saf": "תאריך עמידה בתנאי סף",
+    "depositing_date": "תאריך דיון בהפקדה",
+    "district_name": "שם מחוז",
+    "entity_subtype_desc": "תת-סוג תכנית",
+    "jurstiction_area_name": "תחום גבול שיפוט",
+    "ja_concat": "שם ועדת תכנון",
+    "last_update_date": "תאריך עדכון אחרון",
+    "mp_id": "מזהה תכנית ראשי",
+    "objectid": "OBJECTID",
+    "on_hold_date": "תאריך תחילת טיפול באישור",
+    "open_date": "תאריך סיום טיפול באישור",
+    "pa_concat": "שרשור מרחבי תכנון",
+    "pl_area_dunam": "שטח תכנית רשום בדונם",
+    "pl_by_auth_of": "היררכיית סמכות ועדה",
+    "pl_date_8": "תאריך פרסום ברשומות",
+    "pl_date_advertise": "תאריך פרסום בעיתונים",
+    "pl_date7": "תאריך דיון באישור",
+    "pl_id": "מספר מהדורה",
+    "pl_landuse_string": "סוג ייעוד קרקע",
+    "pl_last_deposit_date": "תאריך אחרון להפקדה",
+    "pl_name": "שם תכנית",
+    "pl_number": "מספר תכנית",
+    "pl_order_print_version": "גירסת הוראות תכנית",
+    "pl_tasrit_prn_version": "גירסת תשריט",
+    "pl_url": "קישור לאתר מידע תכנוני",
+    "plan_area_name": "מרחב תכנון",
+    "plan_charactor_name": "סוג היתר שניתן להוציא",
+    "plan_county_name": "שם יישוב",
+    "pq_authorised_quantity_105": "חדרי מלון מאושר מ\"ר",
+    "pq_authorised_quantity_110": "דיור מיוחד מאושר מ\"ר",
+    "pq_authorised_quantity_120": "מגורים מאושר יח\"ד",
+    "pq_detailed_plan_105": "מלון תיירות מוצע חד'",
+    "pq_detailed_plan_110": "דיור מיוחד מוצע יח\"ד",
+    "pq_detailed_plan_80": "מבני ציבור מוצע מ\"ר",
+    "pq_implementation_105": "תיירות למימוש מ\"ר",
+    "quantity_delta_105": "שינוי מוצע מלונאות מ\"ר",
+    "quantity_delta_110": "שינוי מס' יח' דיור מיוחד",
+    "quantity_delta_120": "שינוי מס' יח' דיור ",
+    "quantity_delta_125": "שינוי שטח דיור מ\"ר",
+    "quantity_delta_60": "שינוי בשטח מבני תעסוקה מ\"ר",
+    "quantity_delta_75": "שינוי בשטח מבני מסחר מ\"ר",
+    "quantity_delta_80": "שינוי בשטח מבני ציבור מ\"ר",
+    "receiving_date": "תאריך קבלת תכנית",
+    "station_desc": "תיאור סטטוס",
+    "internet_short_status": "שלב תכנוני רצוי",
+    "pl_objectives": "מטרות",
+    "pl_rejection_date": "תאריך אחרון להתנגדויות"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 457
+   },
+   "missingReason": null
+  },
+  {
+   "key": "landuse",
+   "title": "ייעודי קרקע",
+   "parent": "plans",
+   "category": "planning",
+   "source": "iplan_xplan",
+   "layerId": 4,
+   "description": "תאי שטח וייעודי קרקע מתוך התכניות המקוונות (Xplan).",
+   "geom": "polygon",
+   "defaultOn": false,
+   "dateField": "last_update_date",
+   "idField": "objectid",
+   "style": {
+    "weight": 0.6,
+    "fillOpacity": 0.55,
+    "colorBy": {
+     "field": "mavat_name",
+     "rules": "landuse"
+    }
+   },
+   "filters": [
+    {
+     "field": "mavat_name",
+     "label": "ייעוד"
+    },
+    {
+     "field": "station_desc",
+     "label": "סטטוס"
+    }
+   ],
+   "popup": {
+    "kind": "landuse",
+    "title": "mavat_name",
+    "subtitle": "pl_number",
+    "fields": [
+     [
+      "mavat_name",
+      "ייעוד"
+     ],
+     [
+      "num",
+      "תא שטח"
+     ],
+     [
+      "legal_area",
+      "שטח רשום (דונם)",
+      "num"
+     ],
+     [
+      "pl_number",
+      "מספר תכנית"
+     ],
+     [
+      "pl_name",
+      "שם תכנית"
+     ],
+     [
+      "station_desc",
+      "סטטוס התכנית"
+     ],
+     [
+      "last_update_date",
+      "עדכון אחרון",
+      "date"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 1503,
+   "file": "layers/landuse.geojson",
+   "sizeKB": 2192,
+   "sourceId": "iplan_xplan:4",
+   "url": "https://ags.iplan.gov.il/arcgisiplan/rest/services/PlanningPublic/Xplan/MapServer/4",
+   "arcgis": true,
+   "oidField": "objectid",
+   "officialLayerName": "יעודי קרקע",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2018-12-04",
+    "2026-10-29"
+   ],
+   "statusCount": {
+    "verified": 1082,
+    "official_unverified": 421
+   },
+   "nbCount": {
+    "armon": 292,
+    "harhoma": 57,
+    "gilo": 695,
+    "tzurbaher": 243,
+    "mukaber": 219
+   },
+   "filterValues": {
+    "mavat_name": [
+     {
+      "value": "דרך מוצעת",
+      "count": 265
+     },
+     {
+      "value": "שטח ציבורי פתוח",
+      "count": 203
+     },
+     {
+      "value": "דרך מאושרת",
+      "count": 153
+     },
+     {
+      "value": "מגורים ג'",
+      "count": 140
+     },
+     {
+      "value": "מגורים ב'",
+      "count": 129
+     },
+     {
+      "value": "מבנים ומוסדות ציבור",
+      "count": 90
+     },
+     {
+      "value": "מגורים ד'",
+      "count": 75
+     },
+     {
+      "value": "שביל",
+      "count": 69
+     },
+     {
+      "value": "יעוד עפ\"י תכנית מאושרת אחרת",
+      "count": 59
+     },
+     {
+      "value": "דרך ו/או טיפול נופי",
+      "count": 49
+     },
+     {
+      "value": "מגורים",
+      "count": 27
+     },
+     {
+      "value": "מגורים מסחר ותעסוקה",
+      "count": 25
+     },
+     {
+      "value": "מגורים א'",
+      "count": 24
+     },
+     {
+      "value": "מגורים ומסחר",
+      "count": 24
+     },
+     {
+      "value": "שטחים פתוחים",
+      "count": 18
+     },
+     {
+      "value": "שטח שהתוכנית אינה חלה עליו",
+      "count": 15
+     },
+     {
+      "value": "מגורים מסחר ומבנים ומוסדות ציבור",
+      "count": 15
+     },
+     {
+      "value": "ככר עירונית",
+      "count": 15
+     },
+     {
+      "value": "שטחים פתוחים ומבנים ומוסדות ציבור",
+      "count": 14
+     },
+     {
+      "value": "שטח פרטי פתוח",
+      "count": 12
+     },
+     {
+      "value": "מתקנים הנדסיים",
+      "count": 11
+     },
+     {
+      "value": "מגורים ומבנים ומוסדות ציבור",
+      "count": 8
+     },
+     {
+      "value": "ספורט ונופש",
+      "count": 6
+     },
+     {
+      "value": "מסחר",
+      "count": 6
+     },
+     {
+      "value": "מסחר תעסוקה ומבנים ומוסדות ציבור",
+      "count": 5
+     },
+     {
+      "value": "מסחר ומבנים ומוסדות ציבור",
+      "count": 4
+     },
+     {
+      "value": "מגורים ותיירות",
+      "count": 4
+     },
+     {
+      "value": "דיור מיוחד",
+      "count": 4
+     },
+     {
+      "value": "מגורים תעסוקה ומבנים ומוסדות ציבור",
+      "count": 4
+     },
+     {
+      "value": "מסחר ומשרדים",
+      "count": 3
+     },
+     {
+      "value": "מגבלות בניה ופיתוח",
+      "count": 3
+     },
+     {
+      "value": "מלונאות (אכסון מלונאי)",
+      "count": 2
+     },
+     {
+      "value": "מבנים ומוסדות ציבור לדת",
+      "count": 2
+     },
+     {
+      "value": "מגורים ותעסוקה",
+      "count": 2
+     },
+     {
+      "value": "טיילת",
+      "count": 2
+     },
+     {
+      "value": "חניון",
+      "count": 2
+     },
+     {
+      "value": "עירוני מעורב",
+      "count": 2
+     },
+     {
+      "value": "מבנים מוסדות ציבור ותחבורה",
+      "count": 2
+     },
+     {
+      "value": "מגורים ומשרדים",
+      "count": 1
+     },
+     {
+      "value": "מרכז תחבורה",
+      "count": 1
+     },
+     {
+      "value": "שטח לתכנון בעתיד",
+      "count": 1
+     },
+     {
+      "value": "דרך נופית",
+      "count": 1
+     },
+     {
+      "value": "תחנת תדלוק",
+      "count": 1
+     },
+     {
+      "value": "תיירות",
+      "count": 1
+     },
+     {
+      "value": "דרך משולבת",
+      "count": 1
+     },
+     {
+      "value": "דיור מיוחד מסחר ומבנים ומוסדות ציבור",
+      "count": 1
+     },
+     {
+      "value": "מסחר ספורט ונופש",
+      "count": 1
+     },
+     {
+      "value": "מגורים ה'",
+      "count": 1
+     }
+    ],
+    "station_desc": [
+     {
+      "value": "אישור",
+      "count": 999
+     },
+     {
+      "value": "במילוי תנאים להפקדה",
+      "count": 269
+     },
+     {
+      "value": "בבדיקה תכנונית",
+      "count": 92
+     },
+     {
+      "value": "הכרעה בהתנגדויות / אישור",
+      "count": 60
+     },
+     {
+      "value": "הפקדה להתנגדויות/השגות",
+      "count": 48
+     },
+     {
+      "value": "בהליך אישור",
+      "count": 30
+     },
+     {
+      "value": "הכנת הודעה 77/78",
+      "count": 5
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "group_id",
+    "last_update_date",
+    "layer_id",
+    "legal_area",
+    "mavat_code",
+    "mavat_name",
+    "mp_id",
+    "num",
+    "objectid",
+    "pl_id",
+    "pl_name",
+    "pl_number",
+    "pl_order_print_version",
+    "pl_tasrit_prn_version",
+    "station",
+    "station_desc"
+   ],
+   "fieldAliases": {
+    "group_id": "מזהה קבוצת שכבות",
+    "last_update_date": "תאריך עדכון אחרון",
+    "layer_id": "מזהה שכבה",
+    "legal_area": "שטח רשום דונם",
+    "mavat_code": "קוד מבא\"ת",
+    "mavat_name": "שם ייעוד קרקע",
+    "mp_id": "מזהה תכנית ראשי",
+    "num": "מזהה תא שטח",
+    "objectid": "ESRI Object ID",
+    "pl_id": "מספר מהדורה",
+    "pl_name": "שם תכנית",
+    "pl_number": "מספר תכנית",
+    "pl_order_print_version": "גירסת הוראות תכנית",
+    "pl_tasrit_prn_version": "גירסת תשריט",
+    "station": "קוד סטטוס",
+    "station_desc": "סטטוס"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 1507
+   },
+   "missingReason": null
+  },
+  {
+   "key": "permits",
+   "title": "היתרים — תיקי רישוי ופיקוח",
+   "category": "planning",
+   "source": "jlm_gis",
+   "layerId": 2110,
+   "description": "נקודת גיאוקוד רשמית לכל תיק רישוי/פיקוח בנייה. השכבה מכילה מספר תיק בלבד; פרטי הבקשה נפתחים במערכת המידע ההנדסי העירונית.",
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#0d47a1",
+    "radius": 4
+   },
+   "popup": {
+    "kind": "permit",
+    "title": "tik_num",
+    "fields": [
+     [
+      "tik_num",
+      "מספר תיק"
+     ]
+    ]
+   },
+   "link": {
+    "template": "https://ykpubdata.jerusalem.muni.il/#/TikDetails?TikNum={tik_num}&SystemCode=26400046",
+    "label": "← תיק הרישוי במערכת העירונית"
+   },
+   "available": true,
+   "count": 4591,
+   "file": "layers/permits.geojson",
+   "sizeKB": 1142,
+   "sourceId": "jlm_gis:2110",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/2110",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "רישוי ופיקוח בניה",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 4591
+   },
+   "nbCount": {
+    "armon": 567,
+    "harhoma": 977,
+    "gilo": 1776,
+    "tzurbaher": 845,
+    "mukaber": 426
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "tik_num"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "tik_num": "מספר תיק"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 3248
+   },
+   "missingReason": null
+  },
+  {
+   "key": "tama38",
+   "title": "תמ\"א 38",
+   "category": "renewal",
+   "source": "jlm_gis",
+   "layerId": 63,
+   "description": "תיקי התחדשות עירונית במסלול תמ\"א 38.",
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "date",
+   "style": {
+    "color": "#00897b",
+    "radius": 6
+   },
+   "filters": [
+    {
+     "field": "status",
+     "label": "סטטוס"
+    }
+   ],
+   "popup": {
+    "kind": "generic",
+    "title": "address",
+    "subtitle": "tik",
+    "fields": [
+     [
+      "status",
+      "סטטוס"
+     ],
+     [
+      "date",
+      "תאריך סטטוס",
+      "date"
+     ],
+     [
+      "status_1",
+      "סטטוס בנייה"
+     ],
+     [
+      "units_exists",
+      "יח\"ד קיימות",
+      "num"
+     ],
+     [
+      "units_tosefet",
+      "תוספת יח\"ד",
+      "num"
+     ],
+     [
+      "harisaa",
+      "הריסה ובנייה מחדש"
+     ],
+     [
+      "open_",
+      "תאריך פתיחת תיק",
+      "date"
+     ],
+     [
+      "neighborhood",
+      "שכונה (לפי העירייה)"
+     ],
+     [
+      "comment",
+      "הערה"
+     ]
+    ]
+   },
+   "link": {
+    "template": "https://ykpubdata.jerusalem.muni.il/#/TikDetails?TikNum={tik}&SystemCode=26400046",
+    "label": "← תיק הרישוי במערכת העירונית"
+   },
+   "available": true,
+   "count": 19,
+   "file": "layers/tama38.geojson",
+   "sizeKB": 13,
+   "sourceId": "jlm_gis:63",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/63",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": " התחדשות עירונית תמ\"א 38",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "01/01/2020",
+    "26/12/2016"
+   ],
+   "statusCount": {
+    "verified": 3,
+    "official_unverified": 16
+   },
+   "nbCount": {
+    "armon": 1,
+    "harhoma": 0,
+    "gilo": 18,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {
+    "status": [
+     {
+      "value": "תכנון - טרם כניסה לרישוי",
+      "count": 11
+     },
+     {
+      "value": "הופק הוצא היתר",
+      "count": 6
+     },
+     {
+      "value": "נפתח תיק היתר",
+      "count": 2
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "OBJECTID",
+    "tik",
+    "address",
+    "neighborhood",
+    "rova",
+    "units_exists",
+    "units_tosefet",
+    "open_",
+    "status",
+    "date",
+    "comment",
+    "harisaa",
+    "Y",
+    "X",
+    "status_1"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "tik": "מספר תיק",
+    "address": "כתובת",
+    "neighborhood": "שכונה",
+    "rova": "רובע",
+    "units_exists": "יח\"ד קימות",
+    "units_tosefet": "תוספת יח\"ד",
+    "open_": "תאריך פתיחת תיק",
+    "status": "סטטוס",
+    "date": "תאריך סטטוס",
+    "comment": "הערה",
+    "harisaa": "הריסה ובניה מחדש",
+    "Y": "Y",
+    "X": "X",
+    "status_1": "סטטוס בניה"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 1
+   },
+   "missingReason": null
+  },
+  {
+   "key": "renewal_pb",
+   "title": "פינוי בינוי",
+   "category": "renewal",
+   "source": "jlm_gis",
+   "layerId": 183,
+   "description": "מתחמי התחדשות עירונית במסלול פינוי-בינוי (מנהלת ההתחדשות העירונית).",
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "date",
+   "style": {
+    "color": "#c2185b",
+    "weight": 2,
+    "fillOpacity": 0.3
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "subtitle": "num",
+    "fields": [
+     [
+      "maslul",
+      "מסלול"
+     ],
+     [
+      "tichnun_s",
+      "סטטוס תכנוני"
+     ],
+     [
+      "date",
+      "תאריך סטטוס",
+      "date"
+     ],
+     [
+      "yazam",
+      "יזם"
+     ],
+     [
+      "units_e",
+      "יח\"ד קיים",
+      "num"
+     ],
+     [
+      "units_p",
+      "יח\"ד מוצע",
+      "num"
+     ],
+     [
+      "units_a",
+      "תוספת יח\"ד",
+      "num"
+     ],
+     [
+      "start",
+      "שנת ייזום"
+     ],
+     [
+      "adress",
+      "כתובות"
+     ],
+     [
+      "schunah",
+      "שכונה (לפי העירייה)"
+     ],
+     [
+      "info",
+      "מידע"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 35,
+   "file": "layers/renewal_pb.geojson",
+   "sizeKB": 72,
+   "sourceId": "jlm_gis:183",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/183",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "התחדשות עירונית פינוי בינוי",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 35
+   },
+   "nbCount": {
+    "armon": 16,
+    "harhoma": 0,
+    "gilo": 19,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "num",
+    "name",
+    "maslul",
+    "yazam",
+    "units_e",
+    "units_p",
+    "tichnun_s",
+    "units_a",
+    "status_num",
+    "adress",
+    "schunah"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "num": "מספר תבע",
+    "name": "שם הפרויקט",
+    "maslul": "מסלול",
+    "yazam": "שם היזם",
+    "units_e": "יח\"ד קיים",
+    "units_p": "יח\"ד מוצע",
+    "tichnun_s": "סטטוס תכנוני",
+    "units_a": "תוספת יח\"ד",
+    "status_num": "קוד סטטוס",
+    "adress": "כתובות",
+    "schunah": "שכונה"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": null
+  },
+  {
+   "key": "renewal_forming",
+   "title": "התחדשות — תכניות בהתהוות",
+   "category": "renewal",
+   "source": "jlm_gis",
+   "layerId": 60,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#f06292",
+    "weight": 2,
+    "fillOpacity": 0.2,
+    "dashArray": "5,4"
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "plan_name",
+    "subtitle": "number",
+    "fields": [
+     [
+      "type",
+      "סוג תכנית"
+     ],
+     [
+      "units",
+      "יח\"ד מתוכננות",
+      "num"
+     ]
+    ]
+   },
+   "available": false,
+   "count": 0,
+   "file": "layers/renewal_forming.geojson",
+   "sizeKB": 0,
+   "sourceId": "jlm_gis:60",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/60",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "התחדשות עירונית תכניות בהתהוות",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 0,
+    "harhoma": 0,
+    "gilo": 0,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [],
+   "fieldAliases": {},
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": "לא נמצאו פריטים בחמש השכונות במקור הרשמי"
+  },
+  {
+   "key": "renewal_approved",
+   "title": "התחדשות — תכניות מאושרות",
+   "category": "renewal",
+   "source": "jlm_gis",
+   "layerId": 61,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#880e4f",
+    "weight": 2,
+    "fillOpacity": 0.25
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "plan_name",
+    "subtitle": "number",
+    "fields": [
+     [
+      "type",
+      "סוג תכנית"
+     ],
+     [
+      "units",
+      "יח\"ד מתוכננות",
+      "num"
+     ]
+    ]
+   },
+   "available": false,
+   "count": 0,
+   "file": "layers/renewal_approved.geojson",
+   "sizeKB": 0,
+   "sourceId": "jlm_gis:61",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/61",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "התחדשות עירונית תכניות מאושרות - גבולות",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 0,
+    "harhoma": 0,
+    "gilo": 0,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [],
+   "fieldAliases": {},
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": "לא נמצאו פריטים בחמש השכונות במקור הרשמי"
+  },
+  {
+   "key": "roads",
+   "title": "כבישים",
+   "category": "infra",
+   "source": "jlm_gis",
+   "layerId": 27,
+   "geom": "line",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "last_edited_date",
+   "outFields": "OBJECTID,STREET,ROADTYPE,ONEWAY,FLANES,TLANES,STATUS,ROADFUNCTI,last_edited_date",
+   "style": {
+    "color": "#757575",
+    "weight": 1.5
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "STREET",
+    "fields": [
+     [
+      "ROADTYPE",
+      "סוג דרך"
+     ],
+     [
+      "ROADFUNCTI",
+      "תפקוד"
+     ],
+     [
+      "ONEWAY",
+      "חד-סטרי"
+     ],
+     [
+      "FLANES",
+      "נתיבים (כיוון א)"
+     ],
+     [
+      "TLANES",
+      "נתיבים (כיוון ב)"
+     ],
+     [
+      "last_edited_date",
+      "עדכון אחרון",
+      "date"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 2993,
+   "file": "layers/roads.geojson",
+   "sizeKB": 1413,
+   "sourceId": "jlm_gis:27",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/27",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "צירי דרכים",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2026-10-31",
+    "2026-10-31"
+   ],
+   "statusCount": {
+    "verified": 2993,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 459,
+    "harhoma": 644,
+    "gilo": 1069,
+    "tzurbaher": 518,
+    "mukaber": 319
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "STREET",
+    "ROADTYPE",
+    "ONEWAY",
+    "STATUS",
+    "ROADFUNCTI",
+    "last_edited_date",
+    "TLANES",
+    "FLANES"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "STREET": "STREET",
+    "ROADTYPE": "ROADTYPE",
+    "ONEWAY": "ONEWAY",
+    "STATUS": "STATUS",
+    "ROADFUNCTI": "ROADFUNCTI",
+    "last_edited_date": "last_edited_date",
+    "TLANES": "TLANES",
+    "FLANES": "FLANES"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 2227
+   },
+   "missingReason": null
+  },
+  {
+   "key": "lrt_line",
+   "title": "רק\"ל — קווים פעילים",
+   "category": "infra",
+   "source": "jlm_gis",
+   "layerId": 97,
+   "geom": "line",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#d32f2f",
+    "weight": 4
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "ROUTE_NAME",
+    "fields": [
+     [
+      "ORIGIN",
+      "מוצא"
+     ],
+     [
+      "DESTINATIO",
+      "יעד"
+     ],
+     [
+      "DESCRIPTIO",
+      "תיאור"
+     ]
+    ]
+   },
+   "available": false,
+   "count": 0,
+   "file": "layers/lrt_line.geojson",
+   "sizeKB": 0,
+   "sourceId": "jlm_gis:97",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/97",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "קו רכבת קלה",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 0,
+    "harhoma": 0,
+    "gilo": 0,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [],
+   "fieldAliases": {},
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": "לא נמצאו פריטים בחמש השכונות במקור הרשמי"
+  },
+  {
+   "key": "lrt_stations",
+   "title": "תחנות רק\"ל",
+   "category": "infra",
+   "source": "jlm_gis",
+   "layerId": 96,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#d32f2f",
+    "radius": 6
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "STOPNAME",
+    "fields": [
+     [
+      "ID",
+      "מזהה תחנה"
+     ],
+     [
+      "ADDRESS",
+      "כתובת"
+     ]
+    ]
+   },
+   "available": false,
+   "count": 0,
+   "file": "layers/lrt_stations.geojson",
+   "sizeKB": 0,
+   "sourceId": "jlm_gis:96",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/96",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "תחנות רכבת קלה",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 0,
+    "harhoma": 0,
+    "gilo": 0,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [],
+   "fieldAliases": {},
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": "לא נמצאו פריטים בחמש השכונות במקור הרשמי"
+  },
+  {
+   "key": "lrt_future_lines",
+   "title": "רק\"ל — קווים עתידיים",
+   "category": "infra",
+   "source": "jlm_gis",
+   "layerId": 171,
+   "geom": "line",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#2e7d32",
+    "weight": 3,
+    "dashArray": "8,5",
+    "colorBy": {
+     "field": "line",
+     "map": {
+      "_": "#2e7d32"
+     }
+    }
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "line",
+    "fields": [
+     [
+      "origin",
+      "יעד"
+     ],
+     [
+      "destinatio",
+      "מוצא"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 3,
+   "file": "layers/lrt_future_lines.geojson",
+   "sizeKB": 24,
+   "sourceId": "jlm_gis:171",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/171",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "רכבת קלה קווים עתידיים",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 3
+   },
+   "nbCount": {
+    "armon": 1,
+    "harhoma": 0,
+    "gilo": 2,
+    "tzurbaher": 1,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "line",
+    "origin",
+    "destinatio"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "line": "line",
+    "origin": "יעד",
+    "destinatio": "מוצא"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": null
+  },
+  {
+   "key": "lrt_future_stations",
+   "title": "תחנות רק\"ל עתידיות",
+   "category": "infra",
+   "source": "jlm_gis",
+   "layerId": 260,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#2e7d32",
+    "radius": 5,
+    "colorBy": {
+     "field": "Color_Main",
+     "map": {
+      "אדום": "#d32f2f",
+      "ירוק": "#2e7d32",
+      "כחול": "#1565c0",
+      "סגול": "#7b1fa2",
+      "_": "#009e89"
+     }
+    }
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "fields": [
+     [
+      "Color_Main",
+      "קו"
+     ],
+     [
+      "Bus_Train",
+      "תחנת אוטובוס ורכבת"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 17,
+   "file": "layers/lrt_future_stations.geojson",
+   "sizeKB": 6,
+   "sourceId": "jlm_gis:260",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/260",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "רכבת קלה תחנות עתידיות",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 17
+   },
+   "nbCount": {
+    "armon": 3,
+    "harhoma": 0,
+    "gilo": 12,
+    "tzurbaher": 2,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "id",
+    "name",
+    "Color_Main",
+    "X",
+    "Y",
+    "GEOID",
+    "ORIG_FID",
+    "Bus_Train"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "id": "id",
+    "name": "שם",
+    "Color_Main": "Color_Main",
+    "X": "X",
+    "Y": "Y",
+    "GEOID": "GEOID",
+    "ORIG_FID": "ORIG_FID",
+    "Bus_Train": "תחנת אוטובוס ורכבת"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 2
+   },
+   "missingReason": null
+  },
+  {
+   "key": "bike_existing",
+   "title": "שבילי אופניים קיימים",
+   "category": "infra",
+   "source": "jlm_gis",
+   "layerId": 14,
+   "geom": "line",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "last_edited_date",
+   "style": {
+    "color": "#00acc1",
+    "weight": 3
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "fields": [
+     [
+      "type",
+      "סוג"
+     ],
+     [
+      "status",
+      "סטטוס"
+     ],
+     [
+      "last_edited_date",
+      "עדכון אחרון",
+      "date"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 27,
+   "file": "layers/bike_existing.geojson",
+   "sizeKB": 31,
+   "sourceId": "jlm_gis:14",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/14",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "שבילי אופניים קיימים",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2026-10-31",
+    "2026-10-31"
+   ],
+   "statusCount": {
+    "verified": 27,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 6,
+    "harhoma": 6,
+    "gilo": 15,
+    "tzurbaher": 1,
+    "mukaber": 2
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "name",
+    "type",
+    "codeStatus",
+    "status",
+    "last_edited_date"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "name": "שם השביל",
+    "type": "סוג",
+    "codeStatus": "קוד סטטוס",
+    "status": "סטטוס",
+    "last_edited_date": "תאריך עדכון"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 10
+   },
+   "missingReason": null
+  },
+  {
+   "key": "bike_strategic",
+   "title": "שבילי אופניים — תכנית אסטרטגית",
+   "category": "infra",
+   "source": "jlm_gis",
+   "layerId": 2120,
+   "geom": "line",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "last_edited_date",
+   "style": {
+    "color": "#4dd0e1",
+    "weight": 2.5,
+    "dashArray": "6,4"
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "fields": [
+     [
+      "type",
+      "סוג שביל"
+     ],
+     [
+      "last_edited_date",
+      "עדכון אחרון",
+      "date"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 110,
+   "file": "layers/bike_strategic.geojson",
+   "sizeKB": 65,
+   "sourceId": "jlm_gis:2120",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/2120",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "רשת שבילי אופניים- תוכנית אסטרטגית",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2026-10-31",
+    "2026-10-31"
+   ],
+   "statusCount": {
+    "verified": 110,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 28,
+    "harhoma": 33,
+    "gilo": 33,
+    "tzurbaher": 11,
+    "mukaber": 9
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "Id",
+    "name",
+    "type",
+    "code_type",
+    "last_edited_date"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "Id": "מספר",
+    "name": "שם שביל",
+    "type": "סוג שביל",
+    "code_type": "קוד סוג",
+    "last_edited_date": "תאריך עדכון"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 58
+   },
+   "missingReason": null
+  },
+  {
+   "key": "bus_stops",
+   "title": "תחנות אוטובוס",
+   "category": "infra",
+   "source": "jlm_gis",
+   "layerId": 0,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#43a047",
+    "radius": 3.5
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "stop_name",
+    "subtitle": "stop_code",
+    "fields": [
+     [
+      "stop_desc",
+      "תיאור"
+     ],
+     [
+      "route_names",
+      "קווים"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 241,
+   "file": "layers/bus_stops.geojson",
+   "sizeKB": 98,
+   "sourceId": "jlm_gis:0",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/0",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "תחנות אוטובוסים",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 241
+   },
+   "nbCount": {
+    "armon": 44,
+    "harhoma": 59,
+    "gilo": 95,
+    "tzurbaher": 19,
+    "mukaber": 24
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "stop_code",
+    "stop_name",
+    "stop_desc",
+    "route_names"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "stop_code": "מספר קטלוגי",
+    "stop_name": "שם תחנה",
+    "stop_desc": "תיאור",
+    "route_names": "קווי האוטובוס"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 143
+   },
+   "missingReason": null
+  },
+  {
+   "key": "minhalim",
+   "title": "גזרות מינהלים קהילתיים",
+   "category": "community",
+   "source": "jlm_gis",
+   "layerId": 591524,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#ff7043",
+    "weight": 2.5,
+    "fillOpacity": 0.05,
+    "dashArray": "4,4"
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "SHEM_1",
+    "fields": [
+     [
+      "minhal_code",
+      "קוד מינהל"
+     ],
+     [
+      "English",
+      "English"
+     ],
+     [
+      "Arabic",
+      "عربي"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 10,
+   "file": "layers/minhalim.geojson",
+   "sizeKB": 89,
+   "sourceId": "jlm_gis:591524",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/591524",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "גזרות מנהלים קהילתיים",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 10
+   },
+   "nbCount": {
+    "armon": 4,
+    "harhoma": 2,
+    "gilo": 5,
+    "tzurbaher": 2,
+    "mukaber": 4
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "SHEM_1",
+    "minhal_code"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "SHEM_1": "שם",
+    "minhal_code": "קוד מנהל"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 4
+   },
+   "missingReason": null
+  },
+  {
+   "key": "minhal_points",
+   "title": "משרדי מינהלים קהילתיים",
+   "category": "community",
+   "source": "jlm_gis",
+   "layerId": 13,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#ff7043",
+    "radius": 6
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "SUG",
+    "fields": [
+     [
+      "SUG",
+      "ראשי / שלוחה"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 4,
+   "file": "layers/minhal_points.geojson",
+   "sizeKB": 1,
+   "sourceId": "jlm_gis:13",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/13",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מנהלים קהילתיים",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 4
+   },
+   "nbCount": {
+    "armon": 1,
+    "harhoma": 1,
+    "gilo": 1,
+    "tzurbaher": 1,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "SUG"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "SUG": "ראשי/שלוחה"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": null
+  },
+  {
+   "key": "edu",
+   "title": "חינוך",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 3,
+   "description": "מוסדות חינוך (מנח\"י — מינהל חינוך ירושלים).",
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#1e88e5",
+    "radius": 5,
+    "colorBy": {
+     "field": "migzar",
+     "map": {
+      "_": "#1e88e5"
+     }
+    }
+   },
+   "filters": [
+    {
+     "field": "lavel_value",
+     "label": "סוג מוסד"
+    },
+    {
+     "field": "migzar",
+     "label": "מגזר"
+    },
+    {
+     "field": "department",
+     "label": "מחלקה"
+    }
+   ],
+   "popup": {
+    "kind": "education",
+    "title": "shem",
+    "subtitle": "lavel_value",
+    "fields": [
+     [
+      "semel",
+      "סמל מוסד"
+     ],
+     [
+      "semel_misrad_hinuch",
+      "סמל משרד החינוך"
+     ],
+     [
+      "department",
+      "מחלקה"
+     ],
+     [
+      "migzar",
+      "מגזר"
+     ],
+     [
+      "maamad",
+      "מעמד"
+     ],
+     [
+      "herkevMinim",
+      "הרכב מינים"
+     ],
+     [
+      "balut_shirut",
+      "שכירות / בעלות"
+     ],
+     [
+      "streetname",
+      "רחוב"
+     ],
+     [
+      "house",
+      "מספר בית"
+     ],
+     [
+      "shuna",
+      "שכונה (לפי העירייה)"
+     ],
+     [
+      "remarks",
+      "הערות"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 283,
+   "file": "layers/edu.geojson",
+   "sizeKB": 166,
+   "sourceId": "jlm_gis:3",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/3",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מוסדות חינוך",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 283
+   },
+   "nbCount": {
+    "armon": 37,
+    "harhoma": 99,
+    "gilo": 89,
+    "tzurbaher": 24,
+    "mukaber": 34
+   },
+   "filterValues": {
+    "lavel_value": [
+     {
+      "value": "גני ילדים",
+      "count": 242
+     },
+     {
+      "value": "יסודי",
+      "count": 30
+     },
+     {
+      "value": "על יסודי",
+      "count": 9
+     },
+     {
+      "value": "רב גילאי",
+      "count": 2
+     }
+    ],
+    "migzar": [
+     {
+      "value": "ממלכתי דתי",
+      "count": 76
+     },
+     {
+      "value": "חרדי",
+      "count": 75
+     },
+     {
+      "value": "ערבי",
+      "count": 65
+     },
+     {
+      "value": "ממלכתי",
+      "count": 56
+     },
+     {
+      "value": "חרדי מנח\"י",
+      "count": 11
+     }
+    ],
+    "department": [
+     {
+      "value": "מנח\"י",
+      "count": 143
+     },
+     {
+      "value": "חינוך חרדי",
+      "count": 75
+     },
+     {
+      "value": "ערבי",
+      "count": 65
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "OBJECTID",
+    "semel",
+    "semel_misrad_hinuch",
+    "shem",
+    "lavel_value",
+    "department",
+    "streetname",
+    "house",
+    "migzar",
+    "maamad",
+    "herkevMinim",
+    "CordX",
+    "CordY",
+    "shuna",
+    "phone",
+    "balut_shirut",
+    "remarks"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "semel": "סמל מוסד",
+    "semel_misrad_hinuch": "סמל משרד החינוך",
+    "shem": "שם מוסד",
+    "lavel_value": "סוג מוסד",
+    "department": "מחלקה",
+    "streetname": "רחוב",
+    "house": "מספר בית",
+    "migzar": "מגזר",
+    "maamad": "מעמד",
+    "herkevMinim": "הרכב מינים",
+    "CordX": "X",
+    "CordY": "Y",
+    "shuna": "שכונה",
+    "phone": "טלפון המוסד",
+    "balut_shirut": "שכירות או בעלות",
+    "remarks": "הערות"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 130
+   },
+   "missingReason": null
+  },
+  {
+   "key": "synagogues",
+   "title": "דת — בתי כנסת",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 66,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#6d4c41",
+    "radius": 4
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "SYMBOLNAME",
+    "fields": [
+     [
+      "ENGLISH",
+      "Name"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 26,
+   "file": "layers/synagogues.geojson",
+   "sizeKB": 6,
+   "sourceId": "jlm_gis:66",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/66",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "בתי כנסת",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 26
+   },
+   "nbCount": {
+    "armon": 5,
+    "harhoma": 5,
+    "gilo": 16,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "SYMBOLNAME",
+    "ENGLISH"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "SYMBOLNAME": "שם",
+    "ENGLISH": "Name"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 1
+   },
+   "missingReason": null
+  },
+  {
+   "key": "mikvaot",
+   "title": "דת — מקוואות",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 67,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#8d6e63",
+    "radius": 5
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "address",
+    "fields": [
+     [
+      "misparbeit",
+      "מספר בית"
+     ],
+     [
+      "shchona",
+      "שכונה (לפי העירייה)"
+     ],
+     [
+      "women_men",
+      "מגזר"
+     ],
+     [
+      "banuy_not",
+      "מצב תכנוני"
+     ],
+     [
+      "tel",
+      "טלפון"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 6,
+   "file": "layers/mikvaot.geojson",
+   "sizeKB": 2,
+   "sourceId": "jlm_gis:67",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/67",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מקוואות",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 6
+   },
+   "nbCount": {
+    "armon": 1,
+    "harhoma": 3,
+    "gilo": 2,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "address",
+    "misparbeit",
+    "shchona",
+    "tel",
+    "women_men",
+    "banuy_not"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "address": "כתובת",
+    "misparbeit": "מספר בית",
+    "shchona": "שכונה",
+    "tel": "טלפון",
+    "women_men": "מגזר",
+    "banuy_not": "מצב תכנוני"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 2
+   },
+   "missingReason": null
+  },
+  {
+   "key": "sport_centers",
+   "title": "ספורט — מרכזי ספורט ופנאי",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 76,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "last_edited_date",
+   "style": {
+    "color": "#fb8c00",
+    "radius": 6
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "INSTITUTEN",
+    "fields": [
+     [
+      "type_teur",
+      "סוג"
+     ],
+     [
+      "ENGLISH",
+      "Name"
+     ],
+     [
+      "last_edited_date",
+      "עדכון אחרון",
+      "date"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 7,
+   "file": "layers/sport_centers.geojson",
+   "sizeKB": 3,
+   "sourceId": "jlm_gis:76",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/76",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מרכזי ספורט ופנאי",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2016-11-01",
+    "2016-11-01"
+   ],
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 7
+   },
+   "nbCount": {
+    "armon": 4,
+    "harhoma": 1,
+    "gilo": 2,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "INSTITUTEN",
+    "CITYNAME",
+    "ENGLISH",
+    "type_teur",
+    "created_date",
+    "last_edited_date"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "INSTITUTEN": "שם",
+    "CITYNAME": "עיר",
+    "ENGLISH": "ENGLISH",
+    "type_teur": "סוג",
+    "created_date": "created_date",
+    "last_edited_date": "last_edited_date"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": null
+  },
+  {
+   "key": "sport_facilities",
+   "title": "ספורט — מתקני ספורט",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 78,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#ffa726",
+    "radius": 4
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "subtitle": "facilityType",
+    "fields": [
+     [
+      "facility",
+      "מתקן"
+     ],
+     [
+      "address",
+      "כתובת"
+     ],
+     [
+      "neighborhood",
+      "שכונה (לפי העירייה)"
+     ],
+     [
+      "lighting",
+      "תאורה"
+     ],
+     [
+      "fencing",
+      "גידור"
+     ],
+     [
+      "basketballHoops",
+      "סלי כדורסל"
+     ],
+     [
+      "soccerGoals",
+      "שערי כדורגל"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 104,
+   "file": "layers/sport_facilities.geojson",
+   "sizeKB": 64,
+   "sourceId": "jlm_gis:78",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/78",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מתקני ספורט",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 104
+   },
+   "nbCount": {
+    "armon": 29,
+    "harhoma": 21,
+    "gilo": 49,
+    "tzurbaher": 5,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "name",
+    "facility",
+    "facilityType",
+    "address",
+    "neighborhood",
+    "basketballHoops",
+    "soccerGoals",
+    "fencing",
+    "lighting",
+    "parking",
+    "airConditioned",
+    "bathrooms",
+    "showers",
+    "drinkingFountain",
+    "Y",
+    "X"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "name": "שם *",
+    "facility": "מתקן",
+    "facilityType": "סוג מתקן",
+    "address": "כתובת *",
+    "neighborhood": "שכונה",
+    "basketballHoops": "סלי כדורסל",
+    "soccerGoals": "שערי כדורגל",
+    "fencing": "גידור",
+    "lighting": "תאורה",
+    "parking": "חניה",
+    "airConditioned": "ממוזג",
+    "bathrooms": "שירותים",
+    "showers": "מקלחות",
+    "drinkingFountain": "מתקן שתיה",
+    "Y": "Y",
+    "X": "X"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 26
+   },
+   "missingReason": null
+  },
+  {
+   "key": "community_buildings",
+   "title": "תרבות וקהילה — מבני חברה ופנאי",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 82,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#ab47bc",
+    "radius": 5
+   },
+   "filters": [
+    {
+     "field": "type",
+     "label": "סוג"
+    }
+   ],
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "subtitle": "type",
+    "fields": [
+     [
+      "street",
+      "רחוב"
+     ],
+     [
+      "house",
+      "מספר בית"
+     ],
+     [
+      "gush",
+      "גוש"
+     ],
+     [
+      "helka",
+      "חלקה"
+     ],
+     [
+      "taba",
+      "תב\"ע"
+     ],
+     [
+      "migrash",
+      "מגרש"
+     ],
+     [
+      "Smr",
+      "שטח (מ\"ר)",
+      "num"
+     ],
+     [
+      "notes",
+      "הערות"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 56,
+   "file": "layers/community_buildings.geojson",
+   "sizeKB": 22,
+   "sourceId": "jlm_gis:82",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/82",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מבני חברה ופנאי",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 56
+   },
+   "nbCount": {
+    "armon": 18,
+    "harhoma": 14,
+    "gilo": 22,
+    "tzurbaher": 1,
+    "mukaber": 1
+   },
+   "filterValues": {
+    "type": [
+     {
+      "value": "מועדון נוער",
+      "count": 14
+     },
+     {
+      "value": "אולם ספורט",
+      "count": 12
+     },
+     {
+      "value": "מגרש ספורט",
+      "count": 9
+     },
+     {
+      "value": "מתנס",
+      "count": 7
+     },
+     {
+      "value": "מועדון קשישים",
+      "count": 6
+     },
+     {
+      "value": "נכסי מתנס",
+      "count": 6
+     },
+     {
+      "value": "ספריה",
+      "count": 2
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "OBJECTID",
+    "type",
+    "name",
+    "street",
+    "gush",
+    "helka",
+    "taba",
+    "migrash",
+    "nehes_num",
+    "X",
+    "Y",
+    "house",
+    "notes",
+    "Smr",
+    "date"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "type": "סוג",
+    "name": "שם",
+    "street": "רחוב",
+    "gush": "גוש",
+    "helka": "חלקה",
+    "taba": "תב\"ע",
+    "migrash": "מגרש",
+    "nehes_num": "מספר נכס",
+    "X": "X",
+    "Y": "Y",
+    "house": "מספר בית",
+    "notes": "הערות",
+    "Smr": "שטח במ\"ר",
+    "date": "תאריך"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 4
+   },
+   "missingReason": null
+  },
+  {
+   "key": "tipat_halav",
+   "title": "רווחה ובריאות — טיפות חלב",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 99,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "last_edited_date",
+   "style": {
+    "color": "#ec407a",
+    "radius": 5
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "tahanaName",
+    "subtitle": "tahananum",
+    "fields": [
+     [
+      "address",
+      "כתובת"
+     ],
+     [
+      "mainPhone",
+      "טלפון"
+     ],
+     [
+      "last_edited_date",
+      "עדכון אחרון",
+      "date"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 3,
+   "file": "layers/tipat_halav.geojson",
+   "sizeKB": 1,
+   "sourceId": "jlm_gis:99",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/99",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "טיפות חלב",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2024-06-23",
+    "2024-06-23"
+   ],
+   "statusCount": {
+    "verified": 3,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 1,
+    "harhoma": 0,
+    "gilo": 1,
+    "tzurbaher": 1,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "tahananum",
+    "tahanaName",
+    "address",
+    "mainNurse",
+    "mainPhone",
+    "fax",
+    "created_date",
+    "last_edited_date"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "tahananum": "מספר תחנה",
+    "tahanaName": "שם תחנה",
+    "address": "כתובת",
+    "mainNurse": "אחות ראשית",
+    "mainPhone": "טלפון ראשי",
+    "fax": "פקס",
+    "created_date": "created_date",
+    "last_edited_date": "last_edited_date"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 1
+   },
+   "missingReason": null
+  },
+  {
+   "key": "kupot",
+   "title": "רווחה ובריאות — קופות חולים",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 245,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "validity_d",
+   "style": {
+    "color": "#e53935",
+    "radius": 5
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "subtitle": "kupa",
+    "fields": [
+     [
+      "kupa",
+      "קופה"
+     ],
+     [
+      "phone1",
+      "טלפון"
+     ],
+     [
+      "gisha",
+      "נגישות"
+     ],
+     [
+      "lift",
+      "מעלית"
+     ],
+     [
+      "languages_",
+      "שפות"
+     ],
+     [
+      "NEIGHBOR_1",
+      "שכונה (לפי העירייה)"
+     ],
+     [
+      "validity_d",
+      "תאריך נכונות נתונים",
+      "date"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 33,
+   "file": "layers/kupot.geojson",
+   "sizeKB": 13,
+   "sourceId": "jlm_gis:245",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/245",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "קופות חולים",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2022/12/06",
+    "2022/12/06"
+   ],
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 33
+   },
+   "nbCount": {
+    "armon": 4,
+    "harhoma": 7,
+    "gilo": 13,
+    "tzurbaher": 5,
+    "mukaber": 4
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "name",
+    "phone1",
+    "fax",
+    "gisha",
+    "validity_d",
+    "NEIGHBOR_1",
+    "kupa",
+    "phone2"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "name": "שם אתר",
+    "phone1": "טלפון 1",
+    "fax": "פקס",
+    "gisha": "נגישות",
+    "validity_d": "תאריך נכונות נתונים",
+    "NEIGHBOR_1": "שכונה",
+    "kupa": "קופה",
+    "phone2": "טלפון 2"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 23
+   },
+   "missingReason": null
+  },
+  {
+   "key": "shelters",
+   "title": "חירום — מקלטים ציבוריים",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 91,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#546e7a",
+    "radius": 4
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "MIS_MIKLAT",
+    "titlePrefix": "מקלט ",
+    "fields": [
+     [
+      "MIS_MIKLAT",
+      "מספר מקלט"
+     ]
+    ]
+   },
+   "available": false,
+   "count": 0,
+   "file": "layers/shelters.geojson",
+   "sizeKB": 0,
+   "sourceId": "jlm_gis:91",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/91",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מקלטים ציבוריים",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 0,
+    "harhoma": 0,
+    "gilo": 0,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [],
+   "fieldAliases": {},
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": "לא נמצאו פריטים בחמש השכונות במקור הרשמי"
+  },
+  {
+   "key": "public_institutions",
+   "title": "מוסדות ומבנים ציבוריים",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 2,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "last_edited_date",
+   "style": {
+    "color": "#795548",
+    "radius": 5
+   },
+   "filters": [
+    {
+     "field": "type_teur",
+     "label": "סוג מוסד"
+    }
+   ],
+   "popup": {
+    "kind": "generic",
+    "title": "INSTITUTEN",
+    "subtitle": "type_teur",
+    "fields": [
+     [
+      "type_teur",
+      "סוג מוסד"
+     ],
+     [
+      "last_edited_date",
+      "עדכון אחרון",
+      "date"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 79,
+   "file": "layers/public_institutions.geojson",
+   "sizeKB": 30,
+   "sourceId": "jlm_gis:2",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/2",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מוסדות ומבנים ציבוריים",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2016-11-01",
+    "2016-11-01"
+   ],
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 79
+   },
+   "nbCount": {
+    "armon": 25,
+    "harhoma": 13,
+    "gilo": 36,
+    "tzurbaher": 0,
+    "mukaber": 5
+   },
+   "filterValues": {
+    "type_teur": [
+     {
+      "value": "חינוך ומחקר",
+      "count": 28
+     },
+     {
+      "value": "בריאות ורווחה",
+      "count": 16
+     },
+     {
+      "value": "תרבות ובידור",
+      "count": 11
+     },
+     {
+      "value": "קניות ומסחר",
+      "count": 10
+     },
+     {
+      "value": "מבנים מיוחדים",
+      "count": 7
+     },
+     {
+      "value": "ספורט ונופש",
+      "count": 6
+     },
+     {
+      "value": "בריכות שחיה",
+      "count": 1
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "OBJECTID",
+    "INSTITUTEN",
+    "type_teur",
+    "created_date",
+    "last_edited_date"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "INSTITUTEN": "שם",
+    "type_teur": "סוג מוסד",
+    "created_date": "created_date",
+    "last_edited_date": "last_edited_date"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 3
+   },
+   "missingReason": null
+  },
+  {
+   "key": "public_buildings",
+   "title": "מבני ציבור (תכסית)",
+   "category": "public_now",
+   "source": "jlm_gis",
+   "layerId": 37,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "last_edited_date",
+   "style": {
+    "color": "#5d4037",
+    "weight": 1.5,
+    "fillOpacity": 0.5
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "INSTITUTEN",
+    "fields": [
+     [
+      "ENGLISH",
+      "Name"
+     ],
+     [
+      "last_edited_date",
+      "עדכון אחרון",
+      "date"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 101,
+   "file": "layers/public_buildings.geojson",
+   "sizeKB": 75,
+   "sourceId": "jlm_gis:37",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/37",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מבני ציבור",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2016-11-01",
+    "2016-11-01"
+   ],
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 101
+   },
+   "nbCount": {
+    "armon": 26,
+    "harhoma": 27,
+    "gilo": 41,
+    "tzurbaher": 2,
+    "mukaber": 5
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "INSTITUTEN",
+    "ENGLISH",
+    "created_date",
+    "last_edited_date",
+    "INSCODE"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "INSTITUTEN": "שם מוסד",
+    "ENGLISH": "NAME",
+    "created_date": "created_date",
+    "last_edited_date": "last_edited_date",
+    "INSCODE": "INSCODE"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 12
+   },
+   "missingReason": null
+  },
+  {
+   "key": "public_plots",
+   "title": "שב\"צ — מגרשים למבני ציבור",
+   "category": "public_future",
+   "source": "jlm_gis",
+   "layerId": 38,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#8B4513",
+    "weight": 1.5,
+    "fillOpacity": 0.35
+   },
+   "popup": {
+    "kind": "shavaz",
+    "title": "Description",
+    "subtitle": "TABA",
+    "fields": [
+     [
+      "TABA",
+      "תב\"ע"
+     ],
+     [
+      "MIGRASH",
+      "מגרש"
+     ],
+     [
+      "YEUD",
+      "קוד ייעוד"
+     ],
+     [
+      "Description",
+      "ייעוד"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 406,
+   "file": "layers/public_plots.geojson",
+   "sizeKB": 280,
+   "sourceId": "jlm_gis:38",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/38",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מגרשים למבני ציבור",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 406
+   },
+   "nbCount": {
+    "armon": 53,
+    "harhoma": 75,
+    "gilo": 110,
+    "tzurbaher": 158,
+    "mukaber": 10
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "TABA",
+    "YEUD",
+    "MIGRASH",
+    "Description"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "TABA": " תבע",
+    "YEUD": "יעוד",
+    "MIGRASH": "מגרש",
+    "Description": "יעוד"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 400
+   },
+   "missingReason": null
+  },
+  {
+   "key": "moria_edu",
+   "title": "פרויקטי חינוך (חברת מוריה)",
+   "category": "public_future",
+   "source": "jlm_gis",
+   "layerId": 236,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#3949ab",
+    "radius": 6
+   },
+   "filters": [
+    {
+     "field": "status",
+     "label": "סטטוס"
+    }
+   ],
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "subtitle": "num",
+    "fields": [
+     [
+      "type",
+      "סוג מוסד"
+     ],
+     [
+      "classes",
+      "מספר כיתות",
+      "num"
+     ],
+     [
+      "status",
+      "סטטוס"
+     ],
+     [
+      "tiur",
+      "תיאור"
+     ],
+     [
+      "mazmin",
+      "מזמין"
+     ],
+     [
+      "begin_",
+      "צו התחלת עבודה",
+      "date"
+     ],
+     [
+      "end_",
+      "מועד סיום",
+      "date"
+     ],
+     [
+      "duration",
+      "משך (חודשים)"
+     ],
+     [
+      "schuna",
+      "שכונה (לפי העירייה)"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 11,
+   "file": "layers/moria_edu.geojson",
+   "sizeKB": 6,
+   "sourceId": "jlm_gis:236",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/236",
+   "arcgis": true,
+   "oidField": "OBJECTID_1",
+   "officialLayerName": "מוריה מבני חינוך",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 11
+   },
+   "nbCount": {
+    "armon": 1,
+    "harhoma": 4,
+    "gilo": 2,
+    "tzurbaher": 4,
+    "mukaber": 0
+   },
+   "filterValues": {
+    "status": [
+     {
+      "value": "ביצוע",
+      "count": 11
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "OBJECTID_1",
+    "Y",
+    "X",
+    "num",
+    "menifa",
+    "name",
+    "type",
+    "classes",
+    "schuna",
+    "tiur",
+    "mazmin",
+    "roshthum",
+    "mehandes",
+    "begin_",
+    "duration",
+    "status"
+   ],
+   "fieldAliases": {
+    "OBJECTID_1": "OBJECTID",
+    "Y": "Y",
+    "X": "X",
+    "num": "מספר פרויקט",
+    "menifa": "מספר מניפה",
+    "name": "שם פרויקט",
+    "type": "סוג מוסד",
+    "classes": "מספר כיתות",
+    "schuna": "שכונה",
+    "tiur": "תאור פרויקט",
+    "mazmin": "מזמין",
+    "roshthum": "מנהל חטיבה",
+    "mehandes": "מהנדס אחראי במוריה",
+    "begin_": "צו התחלת עבודה",
+    "duration": "משך חודשי ביצוע",
+    "status": "סטטוס"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 8
+   },
+   "missingReason": null
+  },
+  {
+   "key": "moria_projects",
+   "title": "פרויקטים בהתהוות (חברת מוריה)",
+   "category": "public_future",
+   "source": "jlm_gis",
+   "layerId": 237,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#5c6bc0",
+    "weight": 2,
+    "fillOpacity": 0.25
+   },
+   "filters": [
+    {
+     "field": "project_type",
+     "label": "סוג פרויקט"
+    },
+    {
+     "field": "status",
+     "label": "סטטוס"
+    }
+   ],
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "subtitle": "plan_num",
+    "fields": [
+     [
+      "project_type",
+      "סוג פרויקט"
+     ],
+     [
+      "status",
+      "סטטוס"
+     ],
+     [
+      "tiur",
+      "תיאור"
+     ],
+     [
+      "mazmin",
+      "מזמין"
+     ],
+     [
+      "agaf",
+      "אגף"
+     ],
+     [
+      "begin_",
+      "צו התחלת עבודה",
+      "date"
+     ],
+     [
+      "end_",
+      "מועד סיום",
+      "date"
+     ],
+     [
+      "duration",
+      "משך (חודשים)"
+     ],
+     [
+      "info1",
+      "מידע"
+     ],
+     [
+      "info2",
+      "מידע נוסף"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 15,
+   "file": "layers/moria_projects.geojson",
+   "sizeKB": 46,
+   "sourceId": "jlm_gis:237",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/237",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "פרויקטים בהתהוות – חברת מוריה",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 15
+   },
+   "nbCount": {
+    "armon": 6,
+    "harhoma": 0,
+    "gilo": 7,
+    "tzurbaher": 2,
+    "mukaber": 1
+   },
+   "filterValues": {
+    "project_type": [
+     {
+      "value": "אגף אורבני",
+      "count": 8
+     },
+     {
+      "value": "אגף רקל",
+      "count": 4
+     },
+     {
+      "value": "אגף מזרח העיר",
+      "count": 2
+     },
+     {
+      "value": "אגף כניסה לעיר",
+      "count": 1
+     }
+    ],
+    "status": [
+     {
+      "value": "ביצוע",
+      "count": 15
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "OBJECTID",
+    "plan_num",
+    "num",
+    "name",
+    "mazmin",
+    "agaf",
+    "thum",
+    "mehandes",
+    "begin_",
+    "duration",
+    "end_",
+    "status",
+    "tiur",
+    "project_type"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "plan_num": "מספר פרויקט",
+    "num": "מספר פרויקט 2",
+    "name": "שם פרויקט",
+    "mazmin": "מזמין",
+    "agaf": "אגף",
+    "thum": "ראש תחום / חטיבה",
+    "mehandes": "מהנדס אחראי במוריה",
+    "begin_": "צו התחלת עבודה",
+    "duration": "משך חודשי ביצוע",
+    "end_": "מועד סיום",
+    "status": "סטטוס",
+    "tiur": "תיאור פרויקט",
+    "project_type": "סוג פרויקט"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 7
+   },
+   "missingReason": null
+  },
+  {
+   "key": "master_plans",
+   "title": "תכניות אב ומתאר שכונתיות",
+   "category": "masterplans",
+   "source": "jlm_gis",
+   "layerId": 169,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#ff6f00",
+    "weight": 2.5,
+    "fillOpacity": 0.08
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "Layer",
+    "subtitle": "number",
+    "fields": [
+     [
+      "sug",
+      "סוג תכנית"
+     ],
+     [
+      "number",
+      "מספר"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 8,
+   "file": "layers/master_plans.geojson",
+   "sizeKB": 81,
+   "sourceId": "jlm_gis:169",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/169",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "תכניות אב ומתאר שכונתיות ",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 8
+   },
+   "nbCount": {
+    "armon": 3,
+    "harhoma": 1,
+    "gilo": 2,
+    "tzurbaher": 2,
+    "mukaber": 4
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "Layer",
+    "sug",
+    "number"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "Layer": "שכונה",
+    "sug": "סוג תוכנית",
+    "number": "מספר"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 2
+   },
+   "missingReason": null
+  },
+  {
+   "key": "master_plan_uses",
+   "title": "ייעודי תכניות אב ומתאר",
+   "parent": "master_plans",
+   "category": "masterplans",
+   "source": "jlm_gis",
+   "layerId": 241,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "weight": 0.6,
+    "fillOpacity": 0.5,
+    "colorBy": {
+     "field": "land_use",
+     "rules": "landuse"
+    }
+   },
+   "filters": [
+    {
+     "field": "land_use",
+     "label": "שימוש"
+    }
+   ],
+   "popup": {
+    "kind": "generic",
+    "title": "land_use",
+    "subtitle": "plane_name",
+    "fields": [
+     [
+      "plane_name",
+      "שם תכנית"
+     ],
+     [
+      "land_use",
+      "שימוש"
+     ],
+     [
+      "num_of_hel",
+      "מספר חלקות"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 118,
+   "file": "layers/master_plan_uses.geojson",
+   "sizeKB": 157,
+   "sourceId": "jlm_gis:241",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/241",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "יעודי תוכניות אב ומתאר",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 118
+   },
+   "nbCount": {
+    "armon": 0,
+    "harhoma": 0,
+    "gilo": 0,
+    "tzurbaher": 116,
+    "mukaber": 2
+   },
+   "filterValues": {
+    "land_use": [
+     {
+      "value": "מגורים",
+      "count": 42
+     },
+     {
+      "value": "דרך מוצעת",
+      "count": 26
+     },
+     {
+      "value": "שטח ציבורי פתוח",
+      "count": 20
+     },
+     {
+      "value": "מבנים ומוסדות ציבור",
+      "count": 16
+     },
+     {
+      "value": "שטח נוף פתוח",
+      "count": 7
+     },
+     {
+      "value": "מגורים מסחר ומבנים ומוסדות ציבור",
+      "count": 6
+     },
+     {
+      "value": "פארק רובעי",
+      "count": 1
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "OBJECTID",
+    "plane_name",
+    "land_use"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "plane_name": "שם תוכנית",
+    "land_use": "שימוש"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 148
+   },
+   "missingReason": null
+  },
+  {
+   "key": "mitar2000",
+   "title": "תכנית מתאר ירושלים 2000 (ייעודים)",
+   "category": "masterplans",
+   "source": "jlm_gis",
+   "layerId": 53,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "historical": true,
+   "style": {
+    "weight": 0.6,
+    "fillOpacity": 0.45,
+    "colorBy": {
+     "field": "YK_TYPE",
+     "rules": "landuse"
+    }
+   },
+   "filters": [
+    {
+     "field": "YK_TYPE",
+     "label": "קבוצת ייעוד"
+    }
+   ],
+   "popup": {
+    "kind": "generic",
+    "title": "YK_TYPE",
+    "fields": [
+     [
+      "YK_TYPE_CODE",
+      "קוד קבוצת ייעוד"
+     ],
+     [
+      "dunam",
+      "שטח (דונם)",
+      "num"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 48,
+   "file": "layers/mitar2000.geojson",
+   "sizeKB": 411,
+   "sourceId": "jlm_gis:53",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/53",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "תכנית מתאר 2000",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 48
+   },
+   "nbCount": {
+    "armon": 11,
+    "harhoma": 7,
+    "gilo": 11,
+    "tzurbaher": 11,
+    "mukaber": 14
+   },
+   "filterValues": {
+    "YK_TYPE": [
+     {
+      "value": "אזור מגורים ג",
+      "count": 15
+     },
+     {
+      "value": "פארק_גן ציבורי",
+      "count": 14
+     },
+     {
+      "value": "אזור מגורים",
+      "count": 7
+     },
+     {
+      "value": "שטח פתוח",
+      "count": 6
+     },
+     {
+      "value": "מלונאות",
+      "count": 3
+     },
+     {
+      "value": "ביניינים ומוסדות ציבור",
+      "count": 2
+     },
+     {
+      "value": "מתקן הנדסי",
+      "count": 1
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "OBJECTID",
+    "YK_TYPE_CODE",
+    "YK_TYPE",
+    "dunam"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "YK_TYPE_CODE": "קוד קב. יעוד",
+    "YK_TYPE": "שם קב. יעוד",
+    "dunam": "שטח בדונם"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 33
+   },
+   "missingReason": null
+  },
+  {
+   "key": "green2000",
+   "title": "שטחים ירוקים — מתאר 2000",
+   "category": "open",
+   "source": "jlm_gis",
+   "layerId": 2070,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "historical": true,
+   "style": {
+    "color": "#2e7d32",
+    "weight": 1,
+    "fillOpacity": 0.4,
+    "fillColor": "#66bb6a"
+   },
+   "filters": [
+    {
+     "field": "yeud",
+     "label": "ייעוד"
+    }
+   ],
+   "popup": {
+    "kind": "generic",
+    "title": "yeud",
+    "fields": [
+     [
+      "yeud",
+      "ייעוד"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 87,
+   "file": "layers/green2000.geojson",
+   "sizeKB": 202,
+   "sourceId": "jlm_gis:2070",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/2070",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "שטחים ירוקים מתאר 2000",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 87
+   },
+   "nbCount": {
+    "armon": 5,
+    "harhoma": 29,
+    "gilo": 27,
+    "tzurbaher": 17,
+    "mukaber": 15
+   },
+   "filterValues": {
+    "yeud": [
+     {
+      "value": "נוף פתוח",
+      "count": 73
+     },
+     {
+      "value": "פארק רובע",
+      "count": 14
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "OBJECTID",
+    "yeud"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "yeud": "ייעוד"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 29
+   },
+   "missingReason": null
+  },
+  {
+   "key": "community_gardens",
+   "title": "גינות קהילתיות",
+   "category": "open",
+   "source": "jlm_gis",
+   "layerId": 101,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#558b2f",
+    "weight": 2,
+    "fillOpacity": 0.5
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "Name",
+    "fields": [
+     [
+      "Status",
+      "מצב הגינה"
+     ],
+     [
+      "Adress",
+      "כתובת"
+     ],
+     [
+      "Minhal",
+      "מינהל קהילתי"
+     ],
+     [
+      "Neighborho",
+      "שכונה (לפי העירייה)"
+     ],
+     [
+      "Area_Meter",
+      "גודל (מ\"ר)",
+      "num"
+     ],
+     [
+      "Date",
+      "תאריך הקמה"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 6,
+   "file": "layers/community_gardens.geojson",
+   "sizeKB": 6,
+   "sourceId": "jlm_gis:101",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/101",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "גינות קהילתיות",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 6
+   },
+   "nbCount": {
+    "armon": 2,
+    "harhoma": 1,
+    "gilo": 3,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "X",
+    "Y",
+    "Name",
+    "Minhal",
+    "Neighborho",
+    "Adress",
+    "Work_Days",
+    "Size",
+    "Date",
+    "Area_Meter",
+    "Status",
+    "Area_Dunam",
+    "Number"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "X": "X",
+    "Y": "Y",
+    "Name": "שם הגינה",
+    "Minhal": "מנהל קהילתי",
+    "Neighborho": "שכונה",
+    "Adress": "כתובת",
+    "Work_Days": "ימי עבודה ושעות",
+    "Size": "גודל הגינה",
+    "Date": "תאריך הקמה",
+    "Area_Meter": "גודל במ\"ר",
+    "Status": "מצב הגינה",
+    "Area_Dunam": "גודל בדונם",
+    "Number": "מספר"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 1
+   },
+   "missingReason": null
+  },
+  {
+   "key": "dog_parks",
+   "title": "גינות כלבים",
+   "category": "open",
+   "source": "jlm_gis",
+   "layerId": 175,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#a1887f",
+    "weight": 2,
+    "fillOpacity": 0.5
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "name",
+    "fields": [
+     [
+      "status",
+      "סטטוס"
+     ],
+     [
+      "shehuna",
+      "שכונה (לפי העירייה)"
+     ],
+     [
+      "yehud",
+      "ייעוד"
+     ],
+     [
+      "taba",
+      "תב\"ע"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 3,
+   "file": "layers/dog_parks.geojson",
+   "sizeKB": 2,
+   "sourceId": "jlm_gis:175",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/175",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "גינות כלבים",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 3
+   },
+   "nbCount": {
+    "armon": 1,
+    "harhoma": 1,
+    "gilo": 1,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "name",
+    "shehuna",
+    "rova",
+    "status",
+    "yehud",
+    "taba"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "name": "name",
+    "shehuna": "shehuna",
+    "rova": "rova",
+    "status": "status",
+    "yehud": "yehud",
+    "taba": "taba"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 1
+   },
+   "missingReason": null
+  },
+  {
+   "key": "urban_nature",
+   "title": "טבע עירוני — אתרים",
+   "category": "open",
+   "source": "jlm_gis",
+   "layerId": 34,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#33691e",
+    "weight": 1.5,
+    "fillOpacity": 0.3,
+    "dashArray": "3,3"
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "SitePolygonName",
+    "subtitle": "SitePolygonID",
+    "fields": [
+     [
+      "SitePolygonDescription",
+      "אפיון השטח"
+     ],
+     [
+      "SitePoliygonCreteriaType",
+      "סיווג ראשי"
+     ],
+     [
+      "SitePolygonEvaluation",
+      "הערכה"
+     ],
+     [
+      "SitePolygonPublicPrivate",
+      "ציבורי או פרטי"
+     ],
+     [
+      "SitePolygonVegType",
+      "אפיון צומח"
+     ],
+     [
+      "SitePolygonZoologyType",
+      "אפיון החי"
+     ],
+     [
+      "SitePreservationLevel",
+      "מצב השתמרות"
+     ],
+     [
+      "SitePolygonVisitDate",
+      "תאריך הרישום"
+     ],
+     [
+      "SitePolygonRemarks",
+      "הערות"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 20,
+   "file": "layers/urban_nature.geojson",
+   "sizeKB": 89,
+   "sourceId": "jlm_gis:34",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/34",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "טבע עירוני - אתרים",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 20
+   },
+   "nbCount": {
+    "armon": 6,
+    "harhoma": 3,
+    "gilo": 7,
+    "tzurbaher": 4,
+    "mukaber": 4
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "SitePolygonID",
+    "SitePolygonName",
+    "SitePolygonDescription",
+    "SitePolygonVisitDate",
+    "SitePolygonLocation",
+    "SitePoligonBorders",
+    "SitePolygonNeighbourhood",
+    "SitePolygonStreet",
+    "SitePolygonPublicPrivate",
+    "SitePolygonSlope",
+    "SitePolygonViewshed",
+    "SitePolygonStoneCoverage",
+    "SitePolygonVegCoverage",
+    "SitePolygonWaterResources",
+    "SitePolygonVegType",
+    "SitePolygonZoologyType",
+    "SitePoligoneConnectivity",
+    "SitePolygonZoologyAccessibi_19",
+    "SitePolygonRemarks",
+    "SitePolygonSurveyorName",
+    "SitePoliygonCreteriaType",
+    "SitePreservationLevel",
+    "SitePolygonNumberLabel",
+    "X",
+    "Y"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "SitePolygonID": "מספר האתר",
+    "SitePolygonName": "שם האתר",
+    "SitePolygonDescription": "אפיון השטח",
+    "SitePolygonVisitDate": "תאריך הרישום",
+    "SitePolygonLocation": "מיקום",
+    "SitePoligonBorders": "גבולות",
+    "SitePolygonNeighbourhood": "שכונה",
+    "SitePolygonStreet": "רחוב",
+    "SitePolygonPublicPrivate": "ציבורי או פרטי",
+    "SitePolygonSlope": "שיפוע",
+    "SitePolygonViewshed": "נצפות ותצפות",
+    "SitePolygonStoneCoverage": "כיסוי סלעי",
+    "SitePolygonVegCoverage": "כיסוי צומח",
+    "SitePolygonWaterResources": "מקור מים",
+    "SitePolygonVegType": "אפיון צומח",
+    "SitePolygonZoologyType": "איפיון החי",
+    "SitePoligoneConnectivity": "חיבור לאתרים נוספים",
+    "SitePolygonZoologyAccessibi_19": "קשר ונגישות בע\"ח",
+    "SitePolygonRemarks": "הערות",
+    "SitePolygonSurveyorName": "שם סוקר/ים",
+    "SitePoliygonCreteriaType": "סיווג ראשי",
+    "SitePreservationLevel": "מצב השתמרות",
+    "SitePolygonNumberLabel": "תווית מספר אתר",
+    "X": "X",
+    "Y": "Y"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 11
+   },
+   "missingReason": null
+  },
+  {
+   "key": "nature_reserves",
+   "title": "שמורות טבע וגנים לאומיים",
+   "category": "open",
+   "source": "jlm_gis",
+   "layerId": 250,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#1b5e20",
+    "weight": 2,
+    "fillOpacity": 0.2
+   },
+   "popup": {
+    "kind": "generic",
+    "titleFromFirstText": true,
+    "fields": []
+   },
+   "available": true,
+   "count": 1,
+   "file": "layers/nature_reserves.geojson",
+   "sizeKB": 16,
+   "sourceId": "jlm_gis:250",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/250",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "שמורות טבע וגנים לאומיים",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 1
+   },
+   "nbCount": {
+    "armon": 0,
+    "harhoma": 0,
+    "gilo": 1,
+    "tzurbaher": 0,
+    "mukaber": 0
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "Tochnit_Nu",
+    "Tochnit_Na",
+    "Tochnit_Ty",
+    "App_Date",
+    "Status_1",
+    "Data_Sourc"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "Tochnit_Nu": "Tochnit_Nu",
+    "Tochnit_Na": "Tochnit_Na",
+    "Tochnit_Ty": "Tochnit_Ty",
+    "App_Date": "App_Date",
+    "Status_1": "Status_1",
+    "Data_Sourc": "Data_Sourc"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 0
+   },
+   "missingReason": null
+  },
+  {
+   "key": "conservation_list",
+   "title": "רשימת השימור העירונית",
+   "category": "heritage",
+   "source": "jlm_gis",
+   "layerId": 1,
+   "geom": "point",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#bf360c",
+    "radius": 5
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "shem",
+    "subtitle": "tikNum",
+    "fields": [
+     [
+      "status",
+      "סטטוס"
+     ],
+     [
+      "sugMivne",
+      "סוג"
+     ],
+     [
+      "perut",
+      "פירוט שימור"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 16,
+   "file": "layers/conservation_list.geojson",
+   "sizeKB": 6,
+   "sourceId": "jlm_gis:1",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/1",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "רשימת השימור העירונית",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 16
+   },
+   "nbCount": {
+    "armon": 14,
+    "harhoma": 0,
+    "gilo": 0,
+    "tzurbaher": 0,
+    "mukaber": 2
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "shem",
+    "tikNum",
+    "status",
+    "sugMivne"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "shem": "שם",
+    "tikNum": "מספר תיק",
+    "status": "מספר תיק",
+    "sugMivne": "סטטוס"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 73
+   },
+   "missingReason": null
+  },
+  {
+   "key": "conservation_compounds",
+   "title": "מתחמים לשימור",
+   "category": "heritage",
+   "source": "jlm_gis",
+   "layerId": 320,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "style": {
+    "color": "#bf360c",
+    "weight": 2,
+    "fillOpacity": 0.15
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "NAME",
+    "fields": []
+   },
+   "available": true,
+   "count": 2,
+   "file": "layers/conservation_compounds.geojson",
+   "sizeKB": 5,
+   "sourceId": "jlm_gis:320",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/320",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מתחמים לשימור",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 2
+   },
+   "nbCount": {
+    "armon": 1,
+    "harhoma": 0,
+    "gilo": 0,
+    "tzurbaher": 1,
+    "mukaber": 1
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "NAME"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "NAME": "שם מתחם"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 4
+   },
+   "missingReason": null
+  },
+  {
+   "key": "excavation",
+   "title": "🚧 היתרי חפירה בתוקף",
+   "category": "works",
+   "source": "jlm_gis",
+   "layerId": 232,
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "dateField": "statusTaarih",
+   "outFields": "OBJECTID,TikID,shemYazam,mahutAvoda,matratAvoda,taarihTokef,shaaYom,shaaLaila,ShaaRoaeshet,statusTeur,statusTaarih,taarihPtihaa",
+   "style": {
+    "color": "#ff9800",
+    "weight": 2,
+    "fillOpacity": 0.45
+   },
+   "popup": {
+    "kind": "generic",
+    "title": "matratAvoda",
+    "subtitle": "TikID",
+    "fields": [
+     [
+      "shemYazam",
+      "היזם / מזמין העבודה"
+     ],
+     [
+      "mahutAvoda",
+      "מטרת העבודה"
+     ],
+     [
+      "taarihTokef",
+      "תוקף ההיתר",
+      "date"
+     ],
+     [
+      "statusTeur",
+      "סטטוס"
+     ],
+     [
+      "statusTaarih",
+      "תאריך סטטוס",
+      "date"
+     ],
+     [
+      "taarihPtihaa",
+      "תאריך פתיחה",
+      "date"
+     ],
+     [
+      "shaaYom",
+      "שעות עבודה — יום"
+     ],
+     [
+      "shaaLaila",
+      "שעות עבודה — לילה"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 66,
+   "file": "layers/excavation.geojson",
+   "sizeKB": 79,
+   "sourceId": "jlm_gis:232",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/232",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "היתרי חפירה בתוקף",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2026-03-23",
+    "2026-10-21"
+   ],
+   "statusCount": {
+    "verified": 66,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 7,
+    "harhoma": 17,
+    "gilo": 37,
+    "tzurbaher": 2,
+    "mukaber": 5
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "TikID",
+    "shemYazam",
+    "mahutAvoda",
+    "matratAvoda",
+    "taarihTokef",
+    "shaaYom",
+    "shaaLaila",
+    "statusTeur",
+    "statusTaarih",
+    "taarihPtihaa"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "TikID": "מספר תיק",
+    "shemYazam": "הייזם – מזמין העבודה",
+    "mahutAvoda": "מטרת העבודה",
+    "matratAvoda": "מהות העבודה",
+    "taarihTokef": "תוקף ההיתר",
+    "shaaYom": "שעות עבודה - יום",
+    "shaaLaila": "שעות עבודה - לילה",
+    "statusTeur": "סטטוס",
+    "statusTaarih": "תאריך סטטוס",
+    "taarihPtihaa": "תאריך פתיחה"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 33
+   },
+   "missingReason": null
+  },
+  {
+   "key": "stat_areas",
+   "title": "אזורים סטטיסטיים — אוכלוסייה (למ\"ס)",
+   "category": "stats",
+   "source": "cbs_gis",
+   "layerId": "statisticalareas_demography2025",
+   "description": "גבולות האזורים הסטטיסטיים 2022 של הלמ\"ס עם נתוני אוכלוסייה לשנת 2025, בצירוף נתונים נבחרים ממפקד 2022 לפי מספר האזור (אותה חלוקה — 2022).",
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "STAT22",
+   "joinCbs": "STAT22",
+   "cbsGdb": true,
+   "dateConst": "2025",
+   "style": {
+    "color": "#7e57c2",
+    "weight": 1.5,
+    "fillOpacity": 0.08
+   },
+   "popup": {
+    "kind": "stat"
+   },
+   "available": true,
+   "count": 34,
+   "file": "layers/stat_areas.geojson",
+   "sizeKB": 240,
+   "sourceId": "cbs_gis:statisticalareas_demography2025",
+   "url": "https://www.cbs.gov.il/he/publications/DocLib/2022/%D7%A7%D7%98%D7%9C%D7%95%D7%92/1.%20%D7%99%D7%99%D7%A9%D7%95%D7%91%D7%99%D7%9D%20%D7%95%D7%97%D7%9C%D7%95%D7%A7%D7%95%D7%AA%20%D7%92%D7%90%D7%95%D7%92%D7%A8%D7%A4%D7%99%D7%95%D7%AA/statisticalareas_demography_2025.gdb.zip",
+   "arcgis": false,
+   "oidField": null,
+   "officialLayerName": "statisticalareas_demography2025",
+   "layerLastEditDate": "2026-10-28",
+   "recordDateRange": [
+    "2026-10-28",
+    "2026-10-28"
+   ],
+   "statusCount": {
+    "verified": 34,
+    "official_unverified": 0
+   },
+   "nbCount": {
+    "armon": 12,
+    "harhoma": 9,
+    "gilo": 12,
+    "tzurbaher": 5,
+    "mukaber": 7
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "SEMEL_YISHUV",
+    "STAT22",
+    "YISHUV_STAT22",
+    "SHEM_YISHUV",
+    "SHEM_YISHUV_ENGLISH",
+    "Main_Function_Code",
+    "Main_Function_Txt",
+    "Religion_yishuv_Code",
+    "Religion_yishuv_Txt",
+    "Pop_Total",
+    "Male_Total",
+    "Female_Total",
+    "age_0_4",
+    "age_5_9",
+    "age_10_14",
+    "age_15_19",
+    "age_20_24",
+    "age_25_29",
+    "age_30_34",
+    "age_35_39",
+    "age_40_44",
+    "age_45_49",
+    "age_50_54",
+    "age_55_59",
+    "age_60_64",
+    "age_65_69",
+    "age_70_74",
+    "age_75_79",
+    "age_80_84",
+    "age_85_up",
+    "Stat22_Ref",
+    "Stat22_Unite"
+   ],
+   "fieldAliases": {
+    "SEMEL_YISHUV": "SEMEL_YISHUV",
+    "STAT22": "STAT22",
+    "YISHUV_STAT22": "YISHUV_STAT22",
+    "SHEM_YISHUV": "SHEM_YISHUV",
+    "SHEM_YISHUV_ENGLISH": "SHEM_YISHUV_ENGLISH",
+    "Main_Function_Code": "Main_Function_Code",
+    "Main_Function_Txt": "Main_Function_Txt",
+    "Religion_yishuv_Code": "Religion_yishuv_Code",
+    "Religion_yishuv_Txt": "Religion_yishuv_Txt",
+    "Pop_Total": "Pop_Total",
+    "Male_Total": "Male_Total",
+    "Female_Total": "Female_Total",
+    "age_0_4": "age_0_4",
+    "age_5_9": "age_5_9",
+    "age_10_14": "age_10_14",
+    "age_15_19": "age_15_19",
+    "age_20_24": "age_20_24",
+    "age_25_29": "age_25_29",
+    "age_30_34": "age_30_34",
+    "age_35_39": "age_35_39",
+    "age_40_44": "age_40_44",
+    "age_45_49": "age_45_49",
+    "age_50_54": "age_50_54",
+    "age_55_59": "age_55_59",
+    "age_60_64": "age_60_64",
+    "age_65_69": "age_65_69",
+    "age_70_74": "age_70_74",
+    "age_75_79": "age_75_79",
+    "age_80_84": "age_80_84",
+    "age_85_up": "age_85_up",
+    "Stat22_Ref": "Stat22_Ref",
+    "Stat22_Unite": "Stat22_Unite"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 209
+   },
+   "missingReason": null
+  },
+  {
+   "key": "buildings",
+   "title": "מבנים (מיפוי 2022)",
+   "category": "stats",
+   "source": "jlm_gis",
+   "layerId": 370,
+   "description": "תכסית מבנים מהמיפוי העירוני 2022, כולל מספר קומות ומספר דירות.",
+   "geom": "polygon",
+   "defaultOn": false,
+   "idField": "OBJECTID",
+   "historical": true,
+   "heavy": true,
+   "outFields": "OBJECTID,MAX_rel_he,NUM_FLOORS,NUM_APTS_C,StreetName,BldNum_1,StreetNa_1,BLDG_TYPE_",
+   "style": {
+    "color": "#455a64",
+    "weight": 0.5,
+    "fillOpacity": 0.55,
+    "colorBy": {
+     "field": "NUM_FLOORS",
+     "steps": [
+      [
+       0,
+       "#cfd8dc"
+      ],
+      [
+       3,
+       "#90a4ae"
+      ],
+      [
+       6,
+       "#607d8b"
+      ],
+      [
+       10,
+       "#37474f"
+      ],
+      [
+       15,
+       "#000000"
+      ]
+     ]
+    }
+   },
+   "popup": {
+    "kind": "generic",
+    "titleTemplate": "{StreetName} {BldNum_1}",
+    "fields": [
+     [
+      "NUM_FLOORS",
+      "מספר קומות",
+      "num"
+     ],
+     [
+      "NUM_APTS_C",
+      "מספר דירות",
+      "num"
+     ],
+     [
+      "MAX_rel_he",
+      "גובה מהקרקע (מ')",
+      "num"
+     ],
+     [
+      "StreetNa_1",
+      "רחוב פינתי"
+     ]
+    ]
+   },
+   "available": true,
+   "count": 8630,
+   "file": "layers/buildings.geojson",
+   "sizeKB": 6343,
+   "sourceId": "jlm_gis:370",
+   "url": "https://gisviewer.jerusalem.muni.il/arcgis/rest/services/BaseLayers/MapServer/370",
+   "arcgis": true,
+   "oidField": "OBJECTID",
+   "officialLayerName": "מבנים 2022",
+   "layerLastEditDate": null,
+   "recordDateRange": null,
+   "statusCount": {
+    "verified": 0,
+    "official_unverified": 8630
+   },
+   "nbCount": {
+    "armon": 858,
+    "harhoma": 1183,
+    "gilo": 2780,
+    "tzurbaher": 2668,
+    "mukaber": 1141
+   },
+   "filterValues": {},
+   "fieldsPresent": [
+    "OBJECTID",
+    "MAX_rel_he",
+    "NUM_FLOORS",
+    "NUM_APTS_C",
+    "StreetName",
+    "BldNum_1",
+    "StreetNa_1"
+   ],
+   "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "MAX_rel_he": "גובה מהקרקע",
+    "NUM_FLOORS": "מספר קומות",
+    "NUM_APTS_C": "NUM_APTS_C",
+    "StreetName": "שם רחוב",
+    "BldNum_1": "מספר בית",
+    "StreetNa_1": "שם רחוב פינתי"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 9179
+   },
+   "missingReason": null
+  },
+  {
+   "key": "plans_wide",
+   "title": "תכניות רחבות / כלל-עירוניות",
+   "category": "hidden",
+   "source": "iplan_xplan",
+   "layerId": 1,
+   "derivedFrom": "plans",
+   "description": "תכניות שהקו הכחול שלהן חותך שכונה, אך רובן (מעל 80%) מחוץ לחמש השכונות ושטחן מעל 2,000 דונם — מוצגות בנפרד כדי לא להסתיר את התכניות המקומיות.",
+   "geom": "polygon",
+   "defaultOn": false,
+   "dateField": "last_update_date",
+   "idField": "objectid",
+   "style": {
+    "color": "#9e9e9e",
+    "weight": 1.5,
+    "fillOpacity": 0.03,
+    "dashArray": "6,6"
+   },
+   "filters": [
+    {
+     "field": "internet_short_status",
+     "label": "סטטוס"
+    }
+   ],
+   "popup": {
+    "kind": "plan"
+   },
+   "link": {
+    "field": "pl_url",
+    "label": "← מבא\"ת (מינהל התכנון)"
+   },
+   "available": true,
+   "count": 7,
+   "file": "layers/plans_wide.geojson",
+   "sizeKB": 845,
+   "sourceId": "iplan_xplan:1",
+   "url": "https://ags.iplan.gov.il/arcgisiplan/rest/services/PlanningPublic/Xplan/MapServer/1",
+   "arcgis": true,
+   "oidField": "objectid",
+   "officialLayerName": "קוים כחולים-תכניות מקוונות",
+   "layerLastEditDate": null,
+   "recordDateRange": [
+    "2018-12-04",
+    "2026-10-21"
+   ],
+   "statusCount": {
+    "verified": 3,
+    "official_unverified": 4
+   },
+   "nbCount": {
+    "armon": 6,
+    "harhoma": 7,
+    "gilo": 7,
+    "tzurbaher": 6,
+    "mukaber": 6
+   },
+   "filterValues": {
+    "internet_short_status": [
+     {
+      "value": "פרסום אישור",
+      "count": 4
+     },
+     {
+      "value": "התכנית אושרה",
+      "count": 1
+     },
+     {
+      "value": "סיום טיפול",
+      "count": 1
+     },
+     {
+      "value": "בתהליך אישור",
+      "count": 1
+     }
+    ]
+   },
+   "fieldsPresent": [
+    "date_saf",
+    "depositing_date",
+    "district_name",
+    "entity_subtype_desc",
+    "jurstiction_area_name",
+    "ja_concat",
+    "last_update_date",
+    "mp_id",
+    "objectid",
+    "on_hold_date",
+    "open_date",
+    "pa_concat",
+    "pl_area_dunam",
+    "pl_by_auth_of",
+    "pl_date_8",
+    "pl_date_advertise",
+    "pl_id",
+    "pl_landuse_string",
+    "pl_last_deposit_date",
+    "pl_name",
+    "pl_number",
+    "pl_order_print_version",
+    "pl_rejection_date",
+    "pl_tasrit_prn_version",
+    "pl_url",
+    "plan_area_name",
+    "plan_charactor_name",
+    "plan_county_name",
+    "pq_authorised_quantity_105",
+    "pq_authorised_quantity_110",
+    "pq_authorised_quantity_120",
+    "pq_detailed_plan_105",
+    "pq_detailed_plan_110",
+    "pq_detailed_plan_80",
+    "pq_implementation_105",
+    "quantity_delta_105",
+    "quantity_delta_110",
+    "quantity_delta_120",
+    "quantity_delta_125",
+    "quantity_delta_60",
+    "quantity_delta_75",
+    "quantity_delta_80",
+    "receiving_date",
+    "station_desc",
+    "internet_short_status",
+    "pl_objectives",
+    "pl_date7"
+   ],
+   "fieldAliases": {
+    "date_saf": "תאריך עמידה בתנאי סף",
+    "depositing_date": "תאריך דיון בהפקדה",
+    "district_name": "שם מחוז",
+    "entity_subtype_desc": "תת-סוג תכנית",
+    "jurstiction_area_name": "תחום גבול שיפוט",
+    "ja_concat": "שם ועדת תכנון",
+    "last_update_date": "תאריך עדכון אחרון",
+    "mp_id": "מזהה תכנית ראשי",
+    "objectid": "OBJECTID",
+    "on_hold_date": "תאריך תחילת טיפול באישור",
+    "open_date": "תאריך סיום טיפול באישור",
+    "pa_concat": "שרשור מרחבי תכנון",
+    "pl_area_dunam": "שטח תכנית רשום בדונם",
+    "pl_by_auth_of": "היררכיית סמכות ועדה",
+    "pl_date_8": "תאריך פרסום ברשומות",
+    "pl_date_advertise": "תאריך פרסום בעיתונים",
+    "pl_id": "מספר מהדורה",
+    "pl_landuse_string": "סוג ייעוד קרקע",
+    "pl_last_deposit_date": "תאריך אחרון להפקדה",
+    "pl_name": "שם תכנית",
+    "pl_number": "מספר תכנית",
+    "pl_order_print_version": "גירסת הוראות תכנית",
+    "pl_rejection_date": "תאריך אחרון להתנגדויות",
+    "pl_tasrit_prn_version": "גירסת תשריט",
+    "pl_url": "קישור לאתר מידע תכנוני",
+    "plan_area_name": "מרחב תכנון",
+    "plan_charactor_name": "סוג היתר שניתן להוציא",
+    "plan_county_name": "שם יישוב",
+    "pq_authorised_quantity_105": "חדרי מלון מאושר מ\"ר",
+    "pq_authorised_quantity_110": "דיור מיוחד מאושר מ\"ר",
+    "pq_authorised_quantity_120": "מגורים מאושר יח\"ד",
+    "pq_detailed_plan_105": "מלון תיירות מוצע חד'",
+    "pq_detailed_plan_110": "דיור מיוחד מוצע יח\"ד",
+    "pq_detailed_plan_80": "מבני ציבור מוצע מ\"ר",
+    "pq_implementation_105": "תיירות למימוש מ\"ר",
+    "quantity_delta_105": "שינוי מוצע מלונאות מ\"ר",
+    "quantity_delta_110": "שינוי מס' יח' דיור מיוחד",
+    "quantity_delta_120": "שינוי מס' יח' דיור ",
+    "quantity_delta_125": "שינוי שטח דיור מ\"ר",
+    "quantity_delta_60": "שינוי בשטח מבני תעסוקה מ\"ר",
+    "quantity_delta_75": "שינוי בשטח מבני מסחר מ\"ר",
+    "quantity_delta_80": "שינוי בשטח מבני ציבור מ\"ר",
+    "receiving_date": "תאריך קבלת תכנית",
+    "station_desc": "תיאור סטטוס",
+    "internet_short_status": "שלב תכנוני רצוי",
+    "pl_objectives": "מטרות",
+    "pl_date7": "תאריך דיון באישור"
+   },
+   "dropped": {
+    "noGeometry": 0,
+    "outsideNeighborhoods": 457
+   },
+   "missingReason": null
+  }
+ ]
+}
